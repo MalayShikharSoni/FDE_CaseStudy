@@ -1,44 +1,44 @@
 {
- "generated_at": "2026-11-09 11:59:11 UTC",
+ "generated_at": "2026-11-16 11:55:59 UTC",
  "app": {
   "id": "com.moveinsync.ets",
   "name": "MoveInSync (employee app)",
   "version": "12.21.0",
-  "snapshot_at": "2026-11-09 11:58:23"
+  "snapshot_at": "2026-11-16 11:55:22"
  },
  "window": {
-  "from": "2025-11-07",
-  "to": "2026-11-07",
+  "from": "2025-11-14",
+  "to": "2026-11-14",
   "days": 365
  },
  "ratings": {
-  "ratings": 116000,
-  "avg": 4.644,
+  "ratings": 116198,
+  "avg": 4.645,
   "pct_by_star": [
-   6.4,
+   6.3,
    0.7,
    1.0,
    5.9,
    86.0
   ],
-  "low_ratings": 8254,
-  "low_avg": 1.104,
+  "low_ratings": 8212,
+  "low_avg": 1.102,
   "avg_without_1_star": 4.892,
-  "score": 4.643,
+  "score": 4.645,
   "histogram": [
-   7395,
-   859,
-   1159,
-   6877,
-   99710
+   7374,
+   838,
+   1180,
+   6907,
+   99899
   ],
-  "written_reviews": 23799
+  "written_reviews": 23823
  },
  "ios": {
   "score": 4.75,
-  "ratings": 61566,
-  "version": "10.52.0",
-  "gap": 0.106
+  "ratings": 61861,
+  "version": "10.53.0",
+  "gap": 0.105
  },
  "countries": [
   {
@@ -47,7 +47,7 @@
    "pct_1": 11.9,
    "pct_low": 12.7,
    "country_reviews": 100,
-   "pulled_at": "2026-11-09 11:58:26"
+   "pulled_at": "2026-11-16 11:55:25"
   },
   {
    "country": "gb",
@@ -55,23 +55,23 @@
    "pct_1": 10.3,
    "pct_low": 10.3,
    "country_reviews": 26,
-   "pulled_at": "2026-11-09 11:58:31"
+   "pulled_at": "2026-11-16 11:55:30"
   },
   {
    "country": "ph",
-   "score": 4.56,
-   "pct_1": 8.1,
-   "pct_low": 10.5,
-   "country_reviews": 284,
-   "pulled_at": "2026-11-09 11:58:28"
+   "score": 4.52,
+   "pct_1": 9.0,
+   "pct_low": 11.4,
+   "country_reviews": 285,
+   "pulled_at": "2026-11-16 11:55:27"
   },
   {
    "country": "in",
    "score": 4.64,
-   "pct_1": 6.4,
-   "pct_low": 7.1,
-   "country_reviews": 23799,
-   "pulled_at": "2026-11-09 11:58:24"
+   "pct_1": 6.3,
+   "pct_low": 7.0,
+   "country_reviews": 23823,
+   "pulled_at": "2026-11-16 11:55:23"
   },
   {
    "country": "sg",
@@ -79,7 +79,7 @@
    "pct_1": 6.6,
    "pct_low": 6.6,
    "country_reviews": 13,
-   "pulled_at": "2026-11-09 11:58:34"
+   "pulled_at": "2026-11-16 11:55:34"
   },
   {
    "country": "lk",
@@ -87,15 +87,15 @@
    "pct_1": 3.8,
    "pct_low": 3.8,
    "country_reviews": 48,
-   "pulled_at": "2026-11-09 11:58:32"
+   "pulled_at": "2026-11-16 11:55:33"
   },
   {
    "country": "za",
-   "score": 4.79,
-   "pct_1": 2.9,
-   "pct_low": 3.9,
-   "country_reviews": 185,
-   "pulled_at": "2026-11-09 11:58:29"
+   "score": 4.69,
+   "pct_1": 4.9,
+   "pct_low": 6.8,
+   "country_reviews": 188,
+   "pulled_at": "2026-11-16 11:55:28"
   }
  ],
  "other_apps": [
@@ -103,53 +103,53 @@
    "id": "com.moveinsync.driver.lite",
    "name": "MoveInSync Partner Lite (driver app)",
    "role": "driver",
-   "score": 4.28,
-   "ratings": 717
+   "score": 4.254902,
+   "ratings": 720
   },
   {
    "id": "com.moveinsync.driver.dco",
    "name": "MoveInSync Driver Partner",
    "role": "driver",
-   "score": 3.7666667,
-   "ratings": 60
+   "score": 3.676923,
+   "ratings": 65
   },
   {
    "id": "field.moveinsync.ets",
    "name": "MoveInSync Field app",
    "role": "field",
-   "score": 4.0833335,
-   "ratings": 24
+   "score": 3.9629629,
+   "ratings": 27
   }
  ],
  "reviews": {
-  "pulled": 24507,
+  "pulled": 24539,
   "lifetime": {
-   "n": 24507,
+   "n": 24539,
    "avg": 3.61,
    "pct_1": 26.1,
    "pct_low": 30.9,
    "pct_5": 53.2
   },
   "last_365": {
-   "n": 2785,
+   "n": 2775,
    "avg": 3.84,
-   "pct_1": 23.9,
-   "pct_low": 27.0,
-   "pct_5": 64.8
+   "pct_1": 24.0,
+   "pct_low": 27.1,
+   "pct_5": 64.7
   },
   "last_90": {
-   "n": 694,
-   "avg": 3.83,
-   "pct_1": 25.2,
-   "pct_low": 28.1,
-   "pct_5": 66.1
+   "n": 671,
+   "avg": 3.85,
+   "pct_1": 25.0,
+   "pct_low": 27.6,
+   "pct_5": 66.5
   },
   "last_30": {
-   "n": 213,
-   "avg": 3.87,
-   "pct_1": 23.5,
-   "pct_low": 27.2,
-   "pct_5": 66.7
+   "n": 192,
+   "avg": 3.8,
+   "pct_1": 24.5,
+   "pct_low": 28.6,
+   "pct_5": 64.6
   },
   "monthly": [
    {
@@ -266,11 +266,11 @@
    },
    {
     "month": "2026-02",
-    "n": 204,
-    "avg": 3.73,
-    "pct_1": 27.9,
-    "pct_low": 30.4,
-    "pct_5": 61.8
+    "n": 203,
+    "avg": 3.74,
+    "pct_1": 27.6,
+    "pct_low": 30.0,
+    "pct_5": 62.1
    },
    {
     "month": "2026-03",
@@ -338,23 +338,23 @@
    },
    {
     "month": "2026-11",
-    "n": 53,
-    "avg": 3.79,
-    "pct_1": 24.5,
-    "pct_low": 28.3,
-    "pct_5": 62.3
+    "n": 86,
+    "avg": 3.69,
+    "pct_1": 26.7,
+    "pct_low": 30.2,
+    "pct_5": 59.3
    }
   ]
  },
  "versions": [
   {
    "version": "12.6",
-   "first_seen": "2025-11-07",
-   "n": 88,
-   "avg": 3.9,
-   "pct_1": 21.6,
-   "pct_low": 23.9,
-   "pct_5": 62.5,
+   "first_seen": "2025-11-14",
+   "n": 50,
+   "avg": 3.82,
+   "pct_1": 24.0,
+   "pct_low": 28.0,
+   "pct_5": 62.0,
    "worse": false,
    "top_themes": [
     "booking_rules",
@@ -447,15 +447,15 @@
   {
    "version": "12.9.4",
    "first_seen": "2026-02-04",
-   "n": 81,
-   "avg": 3.7,
-   "pct_1": 27.2,
-   "pct_low": 30.9,
-   "pct_5": 59.3,
+   "n": 80,
+   "avg": 3.74,
+   "pct_1": 26.2,
+   "pct_low": 30.0,
+   "pct_5": 60.0,
    "worse": false,
    "top_themes": [
     "forced_prompts",
-    "trip_details"
+    "tracking_eta"
    ]
   },
   {
@@ -713,11 +713,11 @@
   {
    "version": "12.19.0",
    "first_seen": "2026-09-21",
-   "n": 123,
-   "avg": 3.78,
-   "pct_1": 27.6,
-   "pct_low": 30.1,
-   "pct_5": 65.9,
+   "n": 124,
+   "avg": 3.76,
+   "pct_1": 28.2,
+   "pct_low": 30.6,
+   "pct_5": 65.3,
    "worse": false,
    "top_themes": [
     "app_wont_open",
@@ -741,11 +741,11 @@
   {
    "version": "12.21.0",
    "first_seen": "2026-10-23",
-   "n": 42,
-   "avg": 3.86,
-   "pct_1": 21.4,
-   "pct_low": 28.6,
-   "pct_5": 64.3,
+   "n": 61,
+   "avg": 3.82,
+   "pct_1": 21.3,
+   "pct_low": 27.9,
+   "pct_5": 62.3,
    "worse": false,
    "top_themes": []
   }
@@ -755,52 +755,52 @@
    {
     "score": 1,
     "n": 667,
-    "replied": 19,
-    "pct": 2.8
+    "replied": 16,
+    "pct": 2.4
    },
    {
     "score": 2,
-    "n": 84,
+    "n": 85,
     "replied": 4,
-    "pct": 4.8
+    "pct": 4.7
    },
    {
     "score": 3,
-    "n": 67,
+    "n": 66,
     "replied": 1,
     "pct": 1.5
    },
    {
     "score": 4,
-    "n": 163,
-    "replied": 3,
-    "pct": 1.8
+    "n": 161,
+    "replied": 2,
+    "pct": 1.2
    },
    {
     "score": 5,
-    "n": 1804,
-    "replied": 34,
-    "pct": 1.9
+    "n": 1796,
+    "replied": 29,
+    "pct": 1.6
    }
   ],
-  "replies": 61,
-  "low_n": 751,
-  "low_replied": 23,
-  "low_pct": 3.1,
-  "to_positive_pct": 60.7,
-  "median_lag_hours": 43.5
+  "replies": 52,
+  "low_n": 752,
+  "low_replied": 20,
+  "low_pct": 2.7,
+  "to_positive_pct": 59.6,
+  "median_lag_hours": 21.6
  },
  "labelling": {
-  "in_scope": 1000,
-  "labelled": 934,
-  "pending": 66,
+  "in_scope": 1003,
+  "labelled": 921,
+  "pending": 82,
   "by": {
-   "claude-code": 934
+   "claude-code": 921
   },
-  "play_low": 701,
-  "ios_low": 153,
-  "specific": 505,
-  "specific_pct": 72.0
+  "play_low": 691,
+  "ios_low": 152,
+  "specific": 497,
+  "specific_pct": 71.9
  },
  "themes": [
   {
@@ -808,18 +808,18 @@
    "stage": "other",
    "definition": "Negative with no usable detail.",
    "provisional": false,
-   "n": 190,
-   "mentions": 190,
-   "share_pct": 27.1,
+   "n": 188,
+   "mentions": 188,
+   "share_pct": 27.2,
    "share_of_specific_pct": null,
    "owners": {
-    "unclear": 180,
+    "unclear": 178,
     "ops": 10
    },
    "after_update": 5,
    "safety": 1,
-   "recent_share_pct": 22.1,
-   "earlier_share_pct": 28.4,
+   "recent_share_pct": 21.0,
+   "earlier_share_pct": 28.6,
    "ios_share_pct": 10.5,
    "rating_lift": 0.056,
    "quotes": [
@@ -853,16 +853,16 @@
    "provisional": false,
    "n": 52,
    "mentions": 56,
-   "share_pct": 7.4,
-   "share_of_specific_pct": 10.3,
+   "share_pct": 7.5,
+   "share_of_specific_pct": 10.5,
    "owners": {
     "app": 52
    },
    "after_update": 0,
    "safety": 0,
-   "recent_share_pct": 6.9,
+   "recent_share_pct": 7.3,
    "earlier_share_pct": 7.6,
-   "ios_share_pct": 12.4,
+   "ios_share_pct": 12.5,
    "rating_lift": 0.015,
    "quotes": [
     {
@@ -893,18 +893,18 @@
    "stage": "access",
    "definition": "App crashes, shows a blank screen, will not open, needs reinstalling, or wrongly says it was not installed from the Play Store.",
    "provisional": false,
-   "n": 52,
-   "mentions": 55,
+   "n": 51,
+   "mentions": 54,
    "share_pct": 7.4,
    "share_of_specific_pct": 10.3,
    "owners": {
-    "app": 52
+    "app": 51
    },
    "after_update": 2,
    "safety": 0,
-   "recent_share_pct": 14.5,
+   "recent_share_pct": 15.3,
    "earlier_share_pct": 5.6,
-   "ios_share_pct": 33.3,
+   "ios_share_pct": 32.9,
    "rating_lift": 0.015,
    "quotes": [
     {
@@ -935,20 +935,20 @@
    "stage": "support",
    "definition": "Helpdesk cannot be reached, cuts the call, or complaints and bug reports get no response.",
    "provisional": false,
-   "n": 43,
-   "mentions": 67,
+   "n": 42,
+   "mentions": 66,
    "share_pct": 6.1,
    "share_of_specific_pct": 8.5,
    "owners": {
     "ops": 29,
-    "app": 14
+    "app": 13
    },
    "after_update": 0,
    "safety": 3,
-   "recent_share_pct": 6.9,
-   "earlier_share_pct": 5.9,
+   "recent_share_pct": 8.1,
+   "earlier_share_pct": 5.6,
    "ios_share_pct": 4.6,
-   "rating_lift": 0.013,
+   "rating_lift": 0.012,
    "quotes": [
     {
      "reviewId": "e074d3ae-507e-40ba-9620-d2f1ea56878a",
@@ -978,18 +978,18 @@
    "stage": "trip_info",
    "definition": "Pickup time, cab number, driver contact or co-passenger details are missing, wrong or keep changing in the app.",
    "provisional": false,
-   "n": 40,
-   "mentions": 49,
-   "share_pct": 5.7,
-   "share_of_specific_pct": 7.9,
+   "n": 39,
+   "mentions": 48,
+   "share_pct": 5.6,
+   "share_of_specific_pct": 7.8,
    "owners": {
-    "app": 39,
+    "app": 38,
     "policy": 1
    },
    "after_update": 3,
    "safety": 1,
-   "recent_share_pct": 2.1,
-   "earlier_share_pct": 6.7,
+   "recent_share_pct": 1.6,
+   "earlier_share_pct": 6.5,
    "ios_share_pct": 0.7,
    "rating_lift": 0.012,
    "quotes": [
@@ -1024,16 +1024,16 @@
    "n": 39,
    "mentions": 47,
    "share_pct": 5.6,
-   "share_of_specific_pct": 7.7,
+   "share_of_specific_pct": 7.8,
    "owners": {
     "app": 39
    },
    "after_update": 2,
    "safety": 0,
-   "recent_share_pct": 6.9,
-   "earlier_share_pct": 5.2,
+   "recent_share_pct": 7.3,
+   "earlier_share_pct": 5.3,
    "ios_share_pct": 4.6,
-   "rating_lift": 0.011,
+   "rating_lift": 0.012,
    "quotes": [
     {
      "reviewId": "6c2c9546-09f9-460d-a61a-0fbe76078cd9",
@@ -1063,17 +1063,17 @@
    "stage": "app_general",
    "definition": "The app forces something before it lets the user continue - mandatory trip rating, pop-ups that will not close, a disclaimer on every open, repeated permission requests, notification spam.",
    "provisional": false,
-   "n": 39,
-   "mentions": 42,
-   "share_pct": 5.6,
-   "share_of_specific_pct": 7.7,
+   "n": 38,
+   "mentions": 41,
+   "share_pct": 5.5,
+   "share_of_specific_pct": 7.6,
    "owners": {
-    "app": 39
+    "app": 38
    },
    "after_update": 2,
    "safety": 1,
-   "recent_share_pct": 5.5,
-   "earlier_share_pct": 5.6,
+   "recent_share_pct": 6.5,
+   "earlier_share_pct": 5.3,
    "ios_share_pct": 5.9,
    "rating_lift": 0.011,
    "quotes": [
@@ -1107,15 +1107,15 @@
    "provisional": false,
    "n": 33,
    "mentions": 38,
-   "share_pct": 4.7,
-   "share_of_specific_pct": 6.5,
+   "share_pct": 4.8,
+   "share_of_specific_pct": 6.6,
    "owners": {
     "ops": 33
    },
    "after_update": 0,
    "safety": 1,
-   "recent_share_pct": 8.3,
-   "earlier_share_pct": 3.8,
+   "recent_share_pct": 7.3,
+   "earlier_share_pct": 4.2,
    "ios_share_pct": 3.9,
    "rating_lift": 0.01,
    "quotes": [
@@ -1147,17 +1147,17 @@
    "stage": "booking",
    "definition": "Cannot complete a booking because of an error, a disabled button, a wrong default, or a confusing booking screen.",
    "provisional": false,
-   "n": 31,
-   "mentions": 39,
-   "share_pct": 4.4,
-   "share_of_specific_pct": 6.1,
+   "n": 30,
+   "mentions": 38,
+   "share_pct": 4.3,
+   "share_of_specific_pct": 6.0,
    "owners": {
-    "app": 31
+    "app": 30
    },
    "after_update": 3,
    "safety": 0,
-   "recent_share_pct": 3.4,
-   "earlier_share_pct": 4.7,
+   "recent_share_pct": 3.2,
+   "earlier_share_pct": 4.6,
    "ios_share_pct": 3.3,
    "rating_lift": 0.009,
    "quotes": [
@@ -1191,14 +1191,14 @@
    "provisional": false,
    "n": 28,
    "mentions": 36,
-   "share_pct": 4.0,
-   "share_of_specific_pct": 5.5,
+   "share_pct": 4.1,
+   "share_of_specific_pct": 5.6,
    "owners": {
     "app": 28
    },
    "after_update": 2,
    "safety": 0,
-   "recent_share_pct": 3.4,
+   "recent_share_pct": 4.0,
    "earlier_share_pct": 4.1,
    "ios_share_pct": 4.6,
    "rating_lift": 0.008,
@@ -1233,15 +1233,15 @@
    "provisional": false,
    "n": 24,
    "mentions": 33,
-   "share_pct": 3.4,
+   "share_pct": 3.5,
    "share_of_specific_pct": 4.8,
    "owners": {
     "ops": 24
    },
    "after_update": 0,
    "safety": 2,
-   "recent_share_pct": 2.8,
-   "earlier_share_pct": 3.6,
+   "recent_share_pct": 3.2,
+   "earlier_share_pct": 3.5,
    "ios_share_pct": 2.6,
    "rating_lift": 0.007,
    "quotes": [
@@ -1273,16 +1273,16 @@
    "stage": "app_general",
    "definition": "Dislikes the interface or a redesign in general, without naming a specific broken flow.",
    "provisional": false,
-   "n": 24,
-   "mentions": 34,
-   "share_pct": 3.4,
-   "share_of_specific_pct": 4.8,
+   "n": 23,
+   "mentions": 33,
+   "share_pct": 3.3,
+   "share_of_specific_pct": 4.6,
    "owners": {
-    "app": 24
+    "app": 23
    },
    "after_update": 5,
    "safety": 0,
-   "recent_share_pct": 3.4,
+   "recent_share_pct": 3.2,
    "earlier_share_pct": 3.4,
    "ios_share_pct": 2.0,
    "rating_lift": 0.007,
@@ -1315,17 +1315,17 @@
    "stage": "access",
    "definition": "Logged out repeatedly, asked to log in every day, or shown \"session expired\".",
    "provisional": false,
-   "n": 22,
-   "mentions": 28,
-   "share_pct": 3.1,
-   "share_of_specific_pct": 4.4,
+   "n": 21,
+   "mentions": 27,
+   "share_pct": 3.0,
+   "share_of_specific_pct": 4.2,
    "owners": {
-    "app": 22
+    "app": 21
    },
    "after_update": 1,
    "safety": 1,
-   "recent_share_pct": 0.7,
-   "earlier_share_pct": 3.8,
+   "recent_share_pct": 0.8,
+   "earlier_share_pct": 3.5,
    "ios_share_pct": 0.0,
    "rating_lift": 0.006,
    "quotes": [
@@ -1353,48 +1353,6 @@
    ]
   },
   {
-   "id": "booking_rules",
-   "stage": "booking",
-   "definition": "Unhappy with a booking rule - cut-off time, how far ahead one can book, waitlist handling, cancellation limits.",
-   "provisional": false,
-   "n": 16,
-   "mentions": 18,
-   "share_pct": 2.3,
-   "share_of_specific_pct": 3.2,
-   "owners": {
-    "policy": 16
-   },
-   "after_update": 0,
-   "safety": 0,
-   "recent_share_pct": 1.4,
-   "earlier_share_pct": 2.5,
-   "ios_share_pct": 1.3,
-   "rating_lift": 0.005,
-   "quotes": [
-    {
-     "reviewId": "d77b60f8-b879-46b4-b998-787ff91f45dd",
-     "date": "2026-05-20",
-     "score": 1,
-     "version": "12.11.1",
-     "text": "I am on a waitlisted status. There were no vacant seats and I want to cancel my booking for me to change it to another schedule however I cannot change or cancel it for some reason!"
-    },
-    {
-     "reviewId": "b4579064-443e-4e37-9c50-3999e69794a4",
-     "date": "2026-04-23",
-     "score": 1,
-     "version": "12.11.2",
-     "text": "Change your ruling when it comes to waitlisted passengers! You should allow them to book a ride again since you decline the waist-listed option! Poor service!"
-    },
-    {
-     "reviewId": "6a1820a3-ce1c-45d1-8ff3-4134c0824acc",
-     "date": "2026-04-23",
-     "score": 1,
-     "version": "",
-     "text": "2025:Very disappointing and disgusting! our company should stop using this app! it doesn't allow wait-listed to rebook even if it's not past the cut off time yet, once all the booked passengers are in, this will automatically disable the ability to rebook! what a retard! 4/23/26 I'm not going to change my review, still a retard, the worst app I've ever gotten!!!"
-    }
-   ]
-  },
-  {
    "id": "address_location",
    "stage": "booking",
    "definition": "Cannot change the home or pickup address, or the app places the address at the wrong spot or a pickup point far from home.",
@@ -1409,8 +1367,8 @@
    },
    "after_update": 0,
    "safety": 0,
-   "recent_share_pct": 0.7,
-   "earlier_share_pct": 2.7,
+   "recent_share_pct": 0.0,
+   "earlier_share_pct": 2.8,
    "ios_share_pct": 3.9,
    "rating_lift": 0.005,
    "quotes": [
@@ -1438,6 +1396,48 @@
    ]
   },
   {
+   "id": "booking_rules",
+   "stage": "booking",
+   "definition": "Unhappy with a booking rule - cut-off time, how far ahead one can book, waitlist handling, cancellation limits.",
+   "provisional": false,
+   "n": 15,
+   "mentions": 17,
+   "share_pct": 2.2,
+   "share_of_specific_pct": 3.0,
+   "owners": {
+    "policy": 15
+   },
+   "after_update": 0,
+   "safety": 0,
+   "recent_share_pct": 0.0,
+   "earlier_share_pct": 2.6,
+   "ios_share_pct": 1.3,
+   "rating_lift": 0.004,
+   "quotes": [
+    {
+     "reviewId": "d77b60f8-b879-46b4-b998-787ff91f45dd",
+     "date": "2026-05-20",
+     "score": 1,
+     "version": "12.11.1",
+     "text": "I am on a waitlisted status. There were no vacant seats and I want to cancel my booking for me to change it to another schedule however I cannot change or cancel it for some reason!"
+    },
+    {
+     "reviewId": "b4579064-443e-4e37-9c50-3999e69794a4",
+     "date": "2026-04-23",
+     "score": 1,
+     "version": "12.11.2",
+     "text": "Change your ruling when it comes to waitlisted passengers! You should allow them to book a ride again since you decline the waist-listed option! Poor service!"
+    },
+    {
+     "reviewId": "6a1820a3-ce1c-45d1-8ff3-4134c0824acc",
+     "date": "2026-04-23",
+     "score": 1,
+     "version": "",
+     "text": "2025:Very disappointing and disgusting! our company should stop using this app! it doesn't allow wait-listed to rebook even if it's not past the cut off time yet, once all the booked passengers are in, this will automatically disable the ability to rebook! what a retard! 4/23/26 I'm not going to change my review, still a retard, the worst app I've ever gotten!!!"
+    }
+   ]
+  },
+  {
    "id": "driver_behaviour",
    "stage": "ride",
    "definition": "Driver is rude, will not wait or call, drives unsafely, or the vehicle is in poor condition.",
@@ -1452,7 +1452,7 @@
    "after_update": 0,
    "safety": 6,
    "recent_share_pct": 4.8,
-   "earlier_share_pct": 1.3,
+   "earlier_share_pct": 1.4,
    "ios_share_pct": 1.3,
    "rating_lift": 0.004,
    "quotes": [
@@ -1495,7 +1495,7 @@
    },
    "after_update": 0,
    "safety": 1,
-   "recent_share_pct": 1.4,
+   "recent_share_pct": 1.6,
    "earlier_share_pct": 1.6,
    "ios_share_pct": 0.0,
    "rating_lift": 0.003,
@@ -1537,8 +1537,8 @@
    },
    "after_update": 0,
    "safety": 0,
-   "recent_share_pct": 1.4,
-   "earlier_share_pct": 1.6,
+   "recent_share_pct": 0.8,
+   "earlier_share_pct": 1.8,
    "ios_share_pct": 2.0,
    "rating_lift": 0.003,
    "quotes": [
@@ -1579,7 +1579,7 @@
    },
    "after_update": 2,
    "safety": 0,
-   "recent_share_pct": 1.4,
+   "recent_share_pct": 1.6,
    "earlier_share_pct": 0.7,
    "ios_share_pct": 2.6,
    "rating_lift": 0.002,
@@ -1621,7 +1621,7 @@
    },
    "after_update": 0,
    "safety": 0,
-   "recent_share_pct": 2.1,
+   "recent_share_pct": 2.4,
    "earlier_share_pct": 0.5,
    "ios_share_pct": 0.0,
    "rating_lift": 0.002,
@@ -1673,22 +1673,22 @@
    "quotes": []
   },
   "R2": {
-   "n": 52,
+   "n": 51,
    "share_pct": 7.4,
-   "ios_share_pct": 33.3,
+   "ios_share_pct": 32.9,
    "rating_lift": 0.015,
    "patterns": [
     {
      "label": "mention the \"not downloaded / installed from Play Store\" message",
-     "n": 9,
-     "of": 701,
+     "n": 8,
+     "of": 691,
      "where": "low-star Play reviews",
      "last_90": 3
     },
     {
      "label": "name a specific phone or Android version that cannot open the app",
      "n": 7,
-     "of": 701,
+     "of": 691,
      "where": "low-star Play reviews",
      "last_90": 6
     }
@@ -1718,36 +1718,36 @@
    ]
   },
   "R3": {
-   "n": 39,
-   "share_pct": 5.6,
+   "n": 38,
+   "share_pct": 5.5,
    "ios_share_pct": 5.9,
    "rating_lift": 0.011,
    "patterns": [
     {
      "label": "object to a forced or repeated trip rating",
      "n": 12,
-     "of": 701,
+     "of": 691,
      "where": "low-star Play reviews",
      "last_90": 3
     },
     {
      "label": "object to accepting the transport policy or \"I agree\" repeatedly",
-     "n": 8,
-     "of": 701,
+     "n": 7,
+     "of": 691,
      "where": "low-star Play reviews",
      "last_90": 1
     },
     {
      "label": "object to notifications, pop-ups or banners",
      "n": 24,
-     "of": 701,
+     "of": 691,
      "where": "low-star Play reviews",
      "last_90": 6
     },
     {
      "label": "object to repeated permission requests",
      "n": 5,
-     "of": 701,
+     "of": 691,
      "where": "low-star Play reviews",
      "last_90": 2
     }
@@ -1785,15 +1785,15 @@
    "quotes": []
   },
   "R5": {
-   "n": 74,
+   "n": 73,
    "share_pct": 10.6,
-   "ios_share_pct": 12.4,
+   "ios_share_pct": 12.5,
    "rating_lift": 0.022,
    "patterns": [
     {
      "label": "mention OTP",
      "n": 51,
-     "of": 701,
+     "of": 691,
      "where": "low-star Play reviews",
      "last_90": 10
     }
@@ -1823,22 +1823,22 @@
    ]
   },
   "R6": {
-   "n": 80,
+   "n": 79,
    "share_pct": 11.4,
-   "ios_share_pct": 37.9,
-   "rating_lift": 0.024,
+   "ios_share_pct": 37.5,
+   "rating_lift": 0.023,
    "patterns": [
     {
      "label": "(iOS) describe a crash while tracking or on the map",
      "n": 12,
-     "of": 153,
+     "of": 152,
      "where": "low-star iOS reviews",
      "last_90": 0
     },
     {
      "label": "(iOS) name an older iPhone or iOS version that stopped working",
      "n": 12,
-     "of": 153,
+     "of": 152,
      "where": "low-star iOS reviews",
      "last_90": 1
     }
@@ -1876,7 +1876,7 @@
     {
      "label": "complain about being asked to review the app",
      "n": 1,
-     "of": 2785,
+     "of": 2775,
      "where": "Play reviews of any rating",
      "last_90": 0
     }
@@ -1892,15 +1892,15 @@
    ]
   },
   "R8": {
-   "n": 114,
-   "share_pct": 16.3,
-   "ios_share_pct": 12.4,
-   "rating_lift": 0.034,
+   "n": 113,
+   "share_pct": 16.4,
+   "ios_share_pct": 12.5,
+   "rating_lift": 0.033,
    "patterns": [
     {
      "label": "mention the helpdesk, helpline or customer support",
      "n": 30,
-     "of": 701,
+     "of": 691,
      "where": "low-star Play reviews",
      "last_90": 8
     }
@@ -1930,22 +1930,22 @@
    ]
   },
   "R9": {
-   "n": 79,
+   "n": 78,
    "share_pct": 11.3,
-   "ios_share_pct": 5.2,
+   "ios_share_pct": 5.3,
    "rating_lift": 0.023,
    "patterns": [
     {
      "label": "mention calling the driver",
      "n": 39,
-     "of": 701,
+     "of": 691,
      "where": "low-star Play reviews",
      "last_90": 7
     },
     {
      "label": "want to see co-passengers or their pickup points",
      "n": 5,
-     "of": 701,
+     "of": 691,
      "where": "low-star Play reviews",
      "last_90": 0
     }
@@ -1983,7 +1983,7 @@
     {
      "label": "mention a no-show",
      "n": 18,
-     "of": 701,
+     "of": 691,
      "where": "low-star Play reviews",
      "last_90": 3
     }
@@ -2013,10 +2013,10 @@
    ]
   },
   "R11": {
-   "n": 63,
-   "share_pct": 9.0,
-   "ios_share_pct": 8.5,
-   "rating_lift": 0.019,
+   "n": 61,
+   "share_pct": 8.8,
+   "ios_share_pct": 8.6,
+   "rating_lift": 0.018,
    "patterns": [],
    "quotes": [
     {
@@ -2044,7 +2044,7 @@
   }
  },
  "reply_queue": {
-  "waiting": 680,
+  "waiting": 673,
   "shown": [
    {
     "reviewId": "7a6441a0-2383-4dd7-83f7-8d54c4af8111",
@@ -2331,41 +2331,41 @@
  "stages": [
   {
    "id": "other",
-   "n": 211,
-   "share_pct": 30.1
+   "n": 209,
+   "share_pct": 30.2
   },
   {
    "id": "access",
-   "n": 154,
+   "n": 152,
    "share_pct": 22.0
   },
   {
    "id": "ride",
    "n": 71,
-   "share_pct": 10.1
+   "share_pct": 10.3
   },
   {
    "id": "app_general",
-   "n": 63,
-   "share_pct": 9.0
+   "n": 61,
+   "share_pct": 8.8
   },
   {
    "id": "booking",
-   "n": 63,
-   "share_pct": 9.0
+   "n": 61,
+   "share_pct": 8.8
   },
   {
    "id": "support",
-   "n": 43,
+   "n": 42,
    "share_pct": 6.1
   },
   {
-   "id": "trip_info",
-   "n": 40,
-   "share_pct": 5.7
+   "id": "tracking",
+   "n": 39,
+   "share_pct": 5.6
   },
   {
-   "id": "tracking",
+   "id": "trip_info",
    "n": 39,
    "share_pct": 5.6
   },
@@ -2383,40 +2383,40 @@
  "owners": [
   {
    "id": "app",
-   "n": 377,
-   "share_pct": 53.8
+   "n": 370,
+   "share_pct": 53.5
   },
   {
    "id": "unclear",
-   "n": 186,
-   "share_pct": 26.5
+   "n": 184,
+   "share_pct": 26.6
   },
   {
    "id": "ops",
    "n": 117,
-   "share_pct": 16.7
+   "share_pct": 16.9
   },
   {
    "id": "policy",
-   "n": 21,
-   "share_pct": 3.0
+   "n": 20,
+   "share_pct": 2.9
   }
  ],
  "owners_of_specific": [
   {
    "id": "app",
-   "n": 377,
-   "share_pct": 74.7
+   "n": 370,
+   "share_pct": 74.4
   },
   {
    "id": "ops",
    "n": 107,
-   "share_pct": 21.2
+   "share_pct": 21.5
   },
   {
    "id": "policy",
-   "n": 21,
-   "share_pct": 4.2
+   "n": 20,
+   "share_pct": 4.0
   }
  ],
  "after_update": {

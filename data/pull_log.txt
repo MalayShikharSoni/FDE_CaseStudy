@@ -366,3 +366,30 @@
 [2026-11-09 11:58:58]   all/hi: no reviews returned (none in this language, or blocked)
 [2026-11-09 11:58:58]   all/hi: done, 0 new reviews in 1 pages
 [2026-11-09 11:58:58]   field.moveinsync.ets: 0 new, 8 total
+[2026-11-16 11:55:22] === com.moveinsync.ets ===
+[2026-11-16 11:55:22]   Play page: score=4.645 ratings=116204 reviews=23823 histogram=[7374, 838, 1180, 6907, 99899] version=12.21.0
+[2026-11-16 11:55:22]   incremental: re-reading from 2026-10-24
+[2026-11-16 11:55:22]   all/en: done, 32 new reviews in 1 pages
+[2026-11-16 11:55:23]   all/hi: done, 0 new reviews in 1 pages
+[2026-11-16 11:55:23]   com.moveinsync.ets: 32 new, 24539 total
+[2026-11-16 11:55:35]   by country: in 4.64, us 4.32, ph 4.52, za 4.69, gb 4.49, lk 4.66, sg 4.65
+[2026-11-16 11:55:35] === com.moveinsync.driver.lite ===
+[2026-11-16 11:55:36]   Play page: score=4.255 ratings=720 reviews=112 histogram=[84, 28, 28, 56, 521] version=Varies with device
+[2026-11-16 11:55:36]   incremental: re-reading from 2026-10-05
+[2026-11-16 11:55:36]   all/en: done, 0 new reviews in 1 pages
+[2026-11-16 11:55:36]   all/hi: done, 0 new reviews in 1 pages
+[2026-11-16 11:55:36]   com.moveinsync.driver.lite: 0 new, 112 total
+[2026-11-16 11:55:36] === com.moveinsync.driver.dco ===
+[2026-11-16 11:55:36]   Play page: score=3.677 ratings=65 reviews=9 histogram=[18, 1, 3, 5, 38] version=Varies with device
+[2026-11-16 11:55:36]   incremental: re-reading from 2026-10-09
+[2026-11-16 11:55:36]   all/en: done, 1 new reviews in 1 pages
+[2026-11-16 11:55:46]   all/hi: no reviews returned (none in this language, or blocked)
+[2026-11-16 11:55:46]   all/hi: done, 0 new reviews in 1 pages
+[2026-11-16 11:55:46]   com.moveinsync.driver.dco: 1 new, 9 total
+[2026-11-16 11:55:46] === field.moveinsync.ets ===
+[2026-11-16 11:55:46]   Play page: score=3.963 ratings=27 reviews=8 histogram=[6, 0, 2, 0, 19] version=1.0.93
+[2026-11-16 11:55:46]   incremental: re-reading from 2026-09-22
+[2026-11-16 11:55:46]   all/en: done, 0 new reviews in 1 pages
+[2026-11-16 11:55:57]   all/hi: no reviews returned (none in this language, or blocked)
+[2026-11-16 11:55:57]   all/hi: done, 0 new reviews in 1 pages
+[2026-11-16 11:55:57]   field.moveinsync.ets: 0 new, 8 total
