@@ -1,44 +1,44 @@
 {
- "generated_at": "2026-11-16 11:55:59 UTC",
+ "generated_at": "2026-11-23 13:30:36 UTC",
  "app": {
   "id": "com.moveinsync.ets",
   "name": "MoveInSync (employee app)",
-  "version": "12.21.0",
-  "snapshot_at": "2026-11-16 11:55:22"
+  "version": "12.22.0",
+  "snapshot_at": "2026-11-23 13:29:51"
  },
  "window": {
-  "from": "2025-11-14",
-  "to": "2026-11-14",
+  "from": "2025-11-21",
+  "to": "2026-11-21",
   "days": 365
  },
  "ratings": {
-  "ratings": 116198,
-  "avg": 4.645,
+  "ratings": 116387,
+  "avg": 4.644,
   "pct_by_star": [
-   6.3,
+   6.4,
    0.7,
    1.0,
    5.9,
    86.0
   ],
-  "low_ratings": 8212,
-  "low_avg": 1.102,
+  "low_ratings": 8268,
+  "low_avg": 1.103,
   "avg_without_1_star": 4.892,
-  "score": 4.645,
+  "score": 4.644,
   "histogram": [
-   7374,
-   838,
-   1180,
-   6907,
-   99899
+   7416,
+   852,
+   1164,
+   6917,
+   100038
   ],
-  "written_reviews": 23823
+  "written_reviews": 23856
  },
  "ios": {
   "score": 4.75,
-  "ratings": 61861,
+  "ratings": 62248,
   "version": "10.53.0",
-  "gap": 0.105
+  "gap": 0.107
  },
  "countries": [
   {
@@ -47,7 +47,7 @@
    "pct_1": 11.9,
    "pct_low": 12.7,
    "country_reviews": 100,
-   "pulled_at": "2026-11-16 11:55:25"
+   "pulled_at": "2026-11-23 13:29:54"
   },
   {
    "country": "gb",
@@ -55,23 +55,31 @@
    "pct_1": 10.3,
    "pct_low": 10.3,
    "country_reviews": 26,
-   "pulled_at": "2026-11-16 11:55:30"
+   "pulled_at": "2026-11-23 13:29:59"
   },
   {
    "country": "ph",
-   "score": 4.52,
-   "pct_1": 9.0,
-   "pct_low": 11.4,
+   "score": 4.53,
+   "pct_1": 8.9,
+   "pct_low": 11.3,
    "country_reviews": 285,
-   "pulled_at": "2026-11-16 11:55:27"
+   "pulled_at": "2026-11-23 13:29:55"
   },
   {
    "country": "in",
    "score": 4.64,
-   "pct_1": 6.3,
-   "pct_low": 7.0,
-   "country_reviews": 23823,
-   "pulled_at": "2026-11-16 11:55:23"
+   "pct_1": 6.4,
+   "pct_low": 7.1,
+   "country_reviews": 23857,
+   "pulled_at": "2026-11-23 13:29:52"
+  },
+  {
+   "country": "lk",
+   "score": 4.65,
+   "pct_1": 3.8,
+   "pct_low": 3.8,
+   "country_reviews": 48,
+   "pulled_at": "2026-11-23 13:30:01"
   },
   {
    "country": "sg",
@@ -79,15 +87,7 @@
    "pct_1": 6.6,
    "pct_low": 6.6,
    "country_reviews": 13,
-   "pulled_at": "2026-11-16 11:55:34"
-  },
-  {
-   "country": "lk",
-   "score": 4.66,
-   "pct_1": 3.8,
-   "pct_low": 3.8,
-   "country_reviews": 48,
-   "pulled_at": "2026-11-16 11:55:33"
+   "pulled_at": "2026-11-23 13:30:02"
   },
   {
    "country": "za",
@@ -95,7 +95,7 @@
    "pct_1": 4.9,
    "pct_low": 6.8,
    "country_reviews": 188,
-   "pulled_at": "2026-11-16 11:55:28"
+   "pulled_at": "2026-11-23 13:29:57"
   }
  ],
  "other_apps": [
@@ -103,15 +103,15 @@
    "id": "com.moveinsync.driver.lite",
    "name": "MoveInSync Partner Lite (driver app)",
    "role": "driver",
-   "score": 4.254902,
-   "ratings": 720
+   "score": 4.25,
+   "ratings": 722
   },
   {
    "id": "com.moveinsync.driver.dco",
    "name": "MoveInSync Driver Partner",
    "role": "driver",
-   "score": 3.676923,
-   "ratings": 65
+   "score": 3.6515152,
+   "ratings": 66
   },
   {
    "id": "field.moveinsync.ets",
@@ -122,34 +122,34 @@
   }
  ],
  "reviews": {
-  "pulled": 24539,
+  "pulled": 24573,
   "lifetime": {
-   "n": 24539,
+   "n": 24573,
    "avg": 3.61,
    "pct_1": 26.1,
    "pct_low": 30.9,
-   "pct_5": 53.2
+   "pct_5": 53.3
   },
   "last_365": {
-   "n": 2775,
-   "avg": 3.84,
-   "pct_1": 24.0,
-   "pct_low": 27.1,
-   "pct_5": 64.7
+   "n": 2768,
+   "avg": 3.85,
+   "pct_1": 23.9,
+   "pct_low": 27.0,
+   "pct_5": 65.0
   },
   "last_90": {
-   "n": 671,
-   "avg": 3.85,
-   "pct_1": 25.0,
-   "pct_low": 27.6,
-   "pct_5": 66.5
+   "n": 648,
+   "avg": 3.86,
+   "pct_1": 24.4,
+   "pct_low": 27.3,
+   "pct_5": 66.4
   },
   "last_30": {
-   "n": 192,
-   "avg": 3.8,
-   "pct_1": 24.5,
-   "pct_low": 28.6,
-   "pct_5": 64.6
+   "n": 180,
+   "avg": 3.83,
+   "pct_1": 23.3,
+   "pct_low": 27.8,
+   "pct_5": 63.9
   },
   "monthly": [
    {
@@ -290,19 +290,19 @@
    },
    {
     "month": "2026-05",
-    "n": 245,
-    "avg": 3.99,
-    "pct_1": 20.8,
-    "pct_low": 22.0,
-    "pct_5": 67.8
+    "n": 244,
+    "avg": 4.0,
+    "pct_1": 20.9,
+    "pct_low": 22.1,
+    "pct_5": 68.0
    },
    {
     "month": "2026-06",
-    "n": 273,
+    "n": 272,
     "avg": 3.56,
-    "pct_1": 31.1,
-    "pct_low": 33.7,
-    "pct_5": 58.2
+    "pct_1": 31.2,
+    "pct_low": 33.8,
+    "pct_5": 58.1
    },
    {
     "month": "2026-07",
@@ -314,11 +314,11 @@
    },
    {
     "month": "2026-08",
-    "n": 241,
-    "avg": 3.65,
-    "pct_1": 28.6,
-    "pct_low": 32.0,
-    "pct_5": 61.0
+    "n": 240,
+    "avg": 3.64,
+    "pct_1": 28.8,
+    "pct_low": 32.1,
+    "pct_5": 60.8
    },
    {
     "month": "2026-09",
@@ -338,37 +338,23 @@
    },
    {
     "month": "2026-11",
-    "n": 86,
-    "avg": 3.69,
-    "pct_1": 26.7,
-    "pct_low": 30.2,
-    "pct_5": 59.3
+    "n": 123,
+    "avg": 3.81,
+    "pct_1": 23.6,
+    "pct_low": 27.6,
+    "pct_5": 62.6
    }
   ]
  },
  "versions": [
   {
-   "version": "12.6",
-   "first_seen": "2025-11-14",
-   "n": 50,
-   "avg": 3.82,
-   "pct_1": 24.0,
-   "pct_low": 28.0,
-   "pct_5": 62.0,
-   "worse": false,
-   "top_themes": [
-    "booking_rules",
-    "booking_flow"
-   ]
-  },
-  {
    "version": "12.7",
-   "first_seen": "2025-11-20",
-   "n": 38,
-   "avg": 3.5,
-   "pct_1": 31.6,
-   "pct_low": 36.8,
-   "pct_5": 57.9,
+   "first_seen": "2025-11-23",
+   "n": 35,
+   "avg": 3.69,
+   "pct_1": 28.6,
+   "pct_low": 31.4,
+   "pct_5": 62.9,
    "worse": false,
    "top_themes": [
     "tracking_eta",
@@ -559,11 +545,11 @@
   {
    "version": "12.12.3",
    "first_seen": "2026-05-15",
-   "n": 113,
-   "avg": 4.03,
-   "pct_1": 20.4,
-   "pct_low": 22.1,
-   "pct_5": 69.0,
+   "n": 112,
+   "avg": 4.04,
+   "pct_1": 20.5,
+   "pct_low": 22.3,
+   "pct_5": 69.6,
    "worse": false,
    "top_themes": [
     "login_otp",
@@ -587,11 +573,11 @@
   {
    "version": "12.13.1",
    "first_seen": "2026-06-05",
-   "n": 95,
-   "avg": 3.68,
-   "pct_1": 30.5,
-   "pct_low": 30.5,
-   "pct_5": 63.2,
+   "n": 94,
+   "avg": 3.67,
+   "pct_1": 30.9,
+   "pct_low": 30.9,
+   "pct_5": 62.8,
    "worse": false,
    "top_themes": [
     "address_location",
@@ -643,11 +629,11 @@
   {
    "version": "12.16.0",
    "first_seen": "2026-07-22",
-   "n": 89,
-   "avg": 3.87,
-   "pct_1": 20.2,
-   "pct_low": 27.0,
-   "pct_5": 65.2,
+   "n": 88,
+   "avg": 3.85,
+   "pct_1": 20.5,
+   "pct_low": 27.3,
+   "pct_5": 64.8,
    "worse": false,
    "top_themes": [
     "tracking_eta",
@@ -699,11 +685,11 @@
   {
    "version": "12.18.1",
    "first_seen": "2026-09-09",
-   "n": 94,
-   "avg": 3.9,
-   "pct_1": 24.5,
-   "pct_low": 26.6,
-   "pct_5": 69.1,
+   "n": 95,
+   "avg": 3.87,
+   "pct_1": 25.3,
+   "pct_low": 27.4,
+   "pct_5": 68.4,
    "worse": false,
    "top_themes": [
     "forced_prompts",
@@ -741,11 +727,22 @@
   {
    "version": "12.21.0",
    "first_seen": "2026-10-23",
-   "n": 61,
-   "avg": 3.82,
-   "pct_1": 21.3,
-   "pct_low": 27.9,
-   "pct_5": 62.3,
+   "n": 65,
+   "avg": 3.85,
+   "pct_1": 20.0,
+   "pct_low": 27.7,
+   "pct_5": 63.1,
+   "worse": false,
+   "top_themes": []
+  },
+  {
+   "version": "12.22.0",
+   "first_seen": "2026-11-08",
+   "n": 36,
+   "avg": 4.25,
+   "pct_1": 13.9,
+   "pct_low": 16.7,
+   "pct_5": 72.2,
    "worse": false,
    "top_themes": []
   }
@@ -754,53 +751,53 @@
   "by_score": [
    {
     "score": 1,
-    "n": 667,
+    "n": 662,
     "replied": 16,
     "pct": 2.4
    },
    {
     "score": 2,
-    "n": 85,
+    "n": 84,
     "replied": 4,
-    "pct": 4.7
+    "pct": 4.8
    },
    {
     "score": 3,
-    "n": 66,
+    "n": 65,
     "replied": 1,
     "pct": 1.5
    },
    {
     "score": 4,
-    "n": 161,
+    "n": 159,
     "replied": 2,
-    "pct": 1.2
+    "pct": 1.3
    },
    {
     "score": 5,
-    "n": 1796,
-    "replied": 29,
+    "n": 1798,
+    "replied": 28,
     "pct": 1.6
    }
   ],
-  "replies": 52,
-  "low_n": 752,
+  "replies": 51,
+  "low_n": 746,
   "low_replied": 20,
   "low_pct": 2.7,
-  "to_positive_pct": 59.6,
-  "median_lag_hours": 21.6
+  "to_positive_pct": 58.8,
+  "median_lag_hours": 12.5
  },
  "labelling": {
-  "in_scope": 1003,
-  "labelled": 921,
-  "pending": 82,
+  "in_scope": 993,
+  "labelled": 901,
+  "pending": 92,
   "by": {
-   "claude-code": 921
+   "claude-code": 901
   },
-  "play_low": 691,
-  "ios_low": 152,
-  "specific": 497,
-  "specific_pct": 71.9
+  "play_low": 677,
+  "ios_low": 147,
+  "specific": 489,
+  "specific_pct": 72.2
  },
  "themes": [
   {
@@ -808,20 +805,20 @@
    "stage": "other",
    "definition": "Negative with no usable detail.",
    "provisional": false,
-   "n": 188,
-   "mentions": 188,
-   "share_pct": 27.2,
+   "n": 182,
+   "mentions": 182,
+   "share_pct": 26.9,
    "share_of_specific_pct": null,
    "owners": {
-    "unclear": 178,
+    "unclear": 172,
     "ops": 10
    },
    "after_update": 5,
-   "safety": 1,
-   "recent_share_pct": 21.0,
-   "earlier_share_pct": 28.6,
-   "ios_share_pct": 10.5,
-   "rating_lift": 0.056,
+   "safety": 0,
+   "recent_share_pct": 21.3,
+   "earlier_share_pct": 27.9,
+   "ios_share_pct": 9.5,
+   "rating_lift": 0.055,
    "quotes": [
     {
      "reviewId": "760cc5ba-26c9-48c6-8e86-13fdb106d7e7",
@@ -853,17 +850,17 @@
    "provisional": false,
    "n": 52,
    "mentions": 56,
-   "share_pct": 7.5,
-   "share_of_specific_pct": 10.5,
+   "share_pct": 7.7,
+   "share_of_specific_pct": 10.6,
    "owners": {
     "app": 52
    },
    "after_update": 0,
    "safety": 0,
-   "recent_share_pct": 7.3,
+   "recent_share_pct": 8.3,
    "earlier_share_pct": 7.6,
-   "ios_share_pct": 12.5,
-   "rating_lift": 0.015,
+   "ios_share_pct": 12.9,
+   "rating_lift": 0.016,
    "quotes": [
     {
      "reviewId": "3e3d8c85-29ba-4636-bb62-ecaf17ffb6c9",
@@ -893,18 +890,18 @@
    "stage": "access",
    "definition": "App crashes, shows a blank screen, will not open, needs reinstalling, or wrongly says it was not installed from the Play Store.",
    "provisional": false,
-   "n": 51,
-   "mentions": 54,
+   "n": 50,
+   "mentions": 52,
    "share_pct": 7.4,
-   "share_of_specific_pct": 10.3,
+   "share_of_specific_pct": 10.2,
    "owners": {
-    "app": 51
+    "app": 50
    },
    "after_update": 2,
    "safety": 0,
-   "recent_share_pct": 15.3,
+   "recent_share_pct": 16.7,
    "earlier_share_pct": 5.6,
-   "ios_share_pct": 32.9,
+   "ios_share_pct": 32.7,
    "rating_lift": 0.015,
    "quotes": [
     {
@@ -937,18 +934,18 @@
    "provisional": false,
    "n": 42,
    "mentions": 66,
-   "share_pct": 6.1,
-   "share_of_specific_pct": 8.5,
+   "share_pct": 6.2,
+   "share_of_specific_pct": 8.6,
    "owners": {
     "ops": 29,
     "app": 13
    },
    "after_update": 0,
    "safety": 3,
-   "recent_share_pct": 8.1,
-   "earlier_share_pct": 5.6,
-   "ios_share_pct": 4.6,
-   "rating_lift": 0.012,
+   "recent_share_pct": 8.3,
+   "earlier_share_pct": 5.8,
+   "ios_share_pct": 4.8,
+   "rating_lift": 0.013,
    "quotes": [
     {
      "reviewId": "e074d3ae-507e-40ba-9620-d2f1ea56878a",
@@ -980,16 +977,16 @@
    "provisional": false,
    "n": 39,
    "mentions": 48,
-   "share_pct": 5.6,
-   "share_of_specific_pct": 7.8,
+   "share_pct": 5.8,
+   "share_of_specific_pct": 8.0,
    "owners": {
     "app": 38,
     "policy": 1
    },
    "after_update": 3,
    "safety": 1,
-   "recent_share_pct": 1.6,
-   "earlier_share_pct": 6.5,
+   "recent_share_pct": 0.9,
+   "earlier_share_pct": 6.7,
    "ios_share_pct": 0.7,
    "rating_lift": 0.012,
    "quotes": [
@@ -1021,18 +1018,18 @@
    "stage": "tracking",
    "definition": "Live vehicle location is stale or wrong, the ETA is inaccurate, or tracking will not load.",
    "provisional": false,
-   "n": 39,
-   "mentions": 47,
+   "n": 38,
+   "mentions": 46,
    "share_pct": 5.6,
    "share_of_specific_pct": 7.8,
    "owners": {
-    "app": 39
+    "app": 38
    },
    "after_update": 2,
    "safety": 0,
-   "recent_share_pct": 7.3,
-   "earlier_share_pct": 5.3,
-   "ios_share_pct": 4.6,
+   "recent_share_pct": 6.5,
+   "earlier_share_pct": 5.4,
+   "ios_share_pct": 4.8,
    "rating_lift": 0.012,
    "quotes": [
     {
@@ -1065,17 +1062,17 @@
    "provisional": false,
    "n": 38,
    "mentions": 41,
-   "share_pct": 5.5,
-   "share_of_specific_pct": 7.6,
+   "share_pct": 5.6,
+   "share_of_specific_pct": 7.8,
    "owners": {
     "app": 38
    },
    "after_update": 2,
    "safety": 1,
    "recent_share_pct": 6.5,
-   "earlier_share_pct": 5.3,
-   "ios_share_pct": 5.9,
-   "rating_lift": 0.011,
+   "earlier_share_pct": 5.4,
+   "ios_share_pct": 6.1,
+   "rating_lift": 0.012,
    "quotes": [
     {
      "reviewId": "ddf6157c-0dc9-443d-b9fd-3cbf4ebf19cf",
@@ -1105,18 +1102,18 @@
    "stage": "ride",
    "definition": "Route is too long, passengers are clubbed badly, pickup order makes no sense, or pickup is set far too early.",
    "provisional": false,
-   "n": 33,
-   "mentions": 38,
-   "share_pct": 4.8,
-   "share_of_specific_pct": 6.6,
+   "n": 32,
+   "mentions": 37,
+   "share_pct": 4.7,
+   "share_of_specific_pct": 6.5,
    "owners": {
-    "ops": 33
+    "ops": 32
    },
    "after_update": 0,
    "safety": 1,
-   "recent_share_pct": 7.3,
-   "earlier_share_pct": 4.2,
-   "ios_share_pct": 3.9,
+   "recent_share_pct": 4.6,
+   "earlier_share_pct": 4.7,
+   "ios_share_pct": 4.1,
    "rating_lift": 0.01,
    "quotes": [
     {
@@ -1147,18 +1144,18 @@
    "stage": "booking",
    "definition": "Cannot complete a booking because of an error, a disabled button, a wrong default, or a confusing booking screen.",
    "provisional": false,
-   "n": 30,
-   "mentions": 38,
-   "share_pct": 4.3,
-   "share_of_specific_pct": 6.0,
+   "n": 28,
+   "mentions": 36,
+   "share_pct": 4.1,
+   "share_of_specific_pct": 5.7,
    "owners": {
-    "app": 30
+    "app": 28
    },
    "after_update": 3,
    "safety": 0,
-   "recent_share_pct": 3.2,
-   "earlier_share_pct": 4.6,
-   "ios_share_pct": 3.3,
+   "recent_share_pct": 2.8,
+   "earlier_share_pct": 4.4,
+   "ios_share_pct": 3.4,
    "rating_lift": 0.009,
    "quotes": [
     {
@@ -1189,18 +1186,18 @@
    "stage": "access",
    "definition": "App is slow, hangs, takes long to load, or uses too much battery or storage. It opens, but badly.",
    "provisional": false,
-   "n": 28,
-   "mentions": 36,
-   "share_pct": 4.1,
-   "share_of_specific_pct": 5.6,
+   "n": 27,
+   "mentions": 35,
+   "share_pct": 4.0,
+   "share_of_specific_pct": 5.5,
    "owners": {
-    "app": 28
+    "app": 27
    },
    "after_update": 2,
    "safety": 0,
-   "recent_share_pct": 4.0,
-   "earlier_share_pct": 4.1,
-   "ios_share_pct": 4.6,
+   "recent_share_pct": 3.7,
+   "earlier_share_pct": 4.0,
+   "ios_share_pct": 4.1,
    "rating_lift": 0.008,
    "quotes": [
     {
@@ -1234,15 +1231,15 @@
    "n": 24,
    "mentions": 33,
    "share_pct": 3.5,
-   "share_of_specific_pct": 4.8,
+   "share_of_specific_pct": 4.9,
    "owners": {
     "ops": 24
    },
    "after_update": 0,
    "safety": 2,
-   "recent_share_pct": 3.2,
+   "recent_share_pct": 3.7,
    "earlier_share_pct": 3.5,
-   "ios_share_pct": 2.6,
+   "ios_share_pct": 2.7,
    "rating_lift": 0.007,
    "quotes": [
     {
@@ -1273,17 +1270,17 @@
    "stage": "app_general",
    "definition": "Dislikes the interface or a redesign in general, without naming a specific broken flow.",
    "provisional": false,
-   "n": 23,
-   "mentions": 33,
-   "share_pct": 3.3,
-   "share_of_specific_pct": 4.6,
+   "n": 22,
+   "mentions": 32,
+   "share_pct": 3.2,
+   "share_of_specific_pct": 4.5,
    "owners": {
-    "app": 23
+    "app": 22
    },
    "after_update": 5,
    "safety": 0,
-   "recent_share_pct": 3.2,
-   "earlier_share_pct": 3.4,
+   "recent_share_pct": 3.7,
+   "earlier_share_pct": 3.2,
    "ios_share_pct": 2.0,
    "rating_lift": 0.007,
    "quotes": [
@@ -1317,14 +1314,14 @@
    "provisional": false,
    "n": 21,
    "mentions": 27,
-   "share_pct": 3.0,
-   "share_of_specific_pct": 4.2,
+   "share_pct": 3.1,
+   "share_of_specific_pct": 4.3,
    "owners": {
     "app": 21
    },
    "after_update": 1,
    "safety": 1,
-   "recent_share_pct": 0.8,
+   "recent_share_pct": 0.9,
    "earlier_share_pct": 3.5,
    "ios_share_pct": 0.0,
    "rating_lift": 0.006,
@@ -1359,8 +1356,8 @@
    "provisional": false,
    "n": 16,
    "mentions": 18,
-   "share_pct": 2.3,
-   "share_of_specific_pct": 3.2,
+   "share_pct": 2.4,
+   "share_of_specific_pct": 3.3,
    "owners": {
     "app": 13,
     "policy": 3
@@ -1369,7 +1366,7 @@
    "safety": 0,
    "recent_share_pct": 0.0,
    "earlier_share_pct": 2.8,
-   "ios_share_pct": 3.9,
+   "ios_share_pct": 4.1,
    "rating_lift": 0.005,
    "quotes": [
     {
@@ -1400,18 +1397,18 @@
    "stage": "booking",
    "definition": "Unhappy with a booking rule - cut-off time, how far ahead one can book, waitlist handling, cancellation limits.",
    "provisional": false,
-   "n": 15,
-   "mentions": 17,
-   "share_pct": 2.2,
-   "share_of_specific_pct": 3.0,
+   "n": 14,
+   "mentions": 15,
+   "share_pct": 2.1,
+   "share_of_specific_pct": 2.9,
    "owners": {
-    "policy": 15
+    "policy": 14
    },
    "after_update": 0,
    "safety": 0,
    "recent_share_pct": 0.0,
-   "earlier_share_pct": 2.6,
-   "ios_share_pct": 1.3,
+   "earlier_share_pct": 2.5,
+   "ios_share_pct": 1.4,
    "rating_lift": 0.004,
    "quotes": [
     {
@@ -1444,16 +1441,16 @@
    "provisional": false,
    "n": 14,
    "mentions": 18,
-   "share_pct": 2.0,
-   "share_of_specific_pct": 2.8,
+   "share_pct": 2.1,
+   "share_of_specific_pct": 2.9,
    "owners": {
     "ops": 14
    },
    "after_update": 0,
    "safety": 6,
-   "recent_share_pct": 4.8,
-   "earlier_share_pct": 1.4,
-   "ios_share_pct": 1.3,
+   "recent_share_pct": 4.6,
+   "earlier_share_pct": 1.6,
+   "ios_share_pct": 1.4,
    "rating_lift": 0.004,
    "quotes": [
     {
@@ -1485,7 +1482,7 @@
    "definition": "Marked as a no-show unfairly or without warning, or penalised for one.",
    "provisional": false,
    "n": 11,
-   "mentions": 16,
+   "mentions": 15,
    "share_pct": 1.6,
    "share_of_specific_pct": 2.2,
    "owners": {
@@ -1495,7 +1492,7 @@
    },
    "after_update": 0,
    "safety": 1,
-   "recent_share_pct": 1.6,
+   "recent_share_pct": 1.9,
    "earlier_share_pct": 1.6,
    "ios_share_pct": 0.0,
    "rating_lift": 0.003,
@@ -1537,7 +1534,7 @@
    },
    "after_update": 0,
    "safety": 0,
-   "recent_share_pct": 0.8,
+   "recent_share_pct": 0.9,
    "earlier_share_pct": 1.8,
    "ios_share_pct": 2.0,
    "rating_lift": 0.003,
@@ -1579,9 +1576,9 @@
    },
    "after_update": 2,
    "safety": 0,
-   "recent_share_pct": 1.6,
+   "recent_share_pct": 1.9,
    "earlier_share_pct": 0.7,
-   "ios_share_pct": 2.6,
+   "ios_share_pct": 2.7,
    "rating_lift": 0.002,
    "quotes": [
     {
@@ -1621,7 +1618,7 @@
    },
    "after_update": 0,
    "safety": 0,
-   "recent_share_pct": 2.4,
+   "recent_share_pct": 2.8,
    "earlier_share_pct": 0.5,
    "ios_share_pct": 0.0,
    "rating_lift": 0.002,
@@ -1673,24 +1670,24 @@
    "quotes": []
   },
   "R2": {
-   "n": 51,
+   "n": 50,
    "share_pct": 7.4,
-   "ios_share_pct": 32.9,
+   "ios_share_pct": 32.7,
    "rating_lift": 0.015,
    "patterns": [
     {
      "label": "mention the \"not downloaded / installed from Play Store\" message",
      "n": 8,
-     "of": 691,
+     "of": 677,
      "where": "low-star Play reviews",
      "last_90": 3
     },
     {
      "label": "name a specific phone or Android version that cannot open the app",
      "n": 7,
-     "of": 691,
+     "of": 677,
      "where": "low-star Play reviews",
-     "last_90": 6
+     "last_90": 4
     }
    ],
    "quotes": [
@@ -1719,37 +1716,37 @@
   },
   "R3": {
    "n": 38,
-   "share_pct": 5.5,
-   "ios_share_pct": 5.9,
-   "rating_lift": 0.011,
+   "share_pct": 5.6,
+   "ios_share_pct": 6.1,
+   "rating_lift": 0.012,
    "patterns": [
     {
      "label": "object to a forced or repeated trip rating",
      "n": 12,
-     "of": 691,
+     "of": 677,
      "where": "low-star Play reviews",
-     "last_90": 3
+     "last_90": 2
     },
     {
      "label": "object to accepting the transport policy or \"I agree\" repeatedly",
      "n": 7,
-     "of": 691,
+     "of": 677,
      "where": "low-star Play reviews",
      "last_90": 1
     },
     {
      "label": "object to notifications, pop-ups or banners",
      "n": 24,
-     "of": 691,
+     "of": 677,
      "where": "low-star Play reviews",
      "last_90": 6
     },
     {
      "label": "object to repeated permission requests",
      "n": 5,
-     "of": 691,
+     "of": 677,
      "where": "low-star Play reviews",
-     "last_90": 2
+     "last_90": 1
     }
    ],
    "quotes": [
@@ -1786,14 +1783,14 @@
   },
   "R5": {
    "n": 73,
-   "share_pct": 10.6,
-   "ios_share_pct": 12.5,
+   "share_pct": 10.8,
+   "ios_share_pct": 12.9,
    "rating_lift": 0.022,
    "patterns": [
     {
      "label": "mention OTP",
      "n": 51,
-     "of": 691,
+     "of": 677,
      "where": "low-star Play reviews",
      "last_90": 10
     }
@@ -1823,22 +1820,22 @@
    ]
   },
   "R6": {
-   "n": 79,
+   "n": 77,
    "share_pct": 11.4,
-   "ios_share_pct": 37.5,
+   "ios_share_pct": 36.7,
    "rating_lift": 0.023,
    "patterns": [
     {
      "label": "(iOS) describe a crash while tracking or on the map",
-     "n": 12,
-     "of": 152,
+     "n": 11,
+     "of": 147,
      "where": "low-star iOS reviews",
      "last_90": 0
     },
     {
      "label": "(iOS) name an older iPhone or iOS version that stopped working",
      "n": 12,
-     "of": 152,
+     "of": 147,
      "where": "low-star iOS reviews",
      "last_90": 1
     }
@@ -1876,7 +1873,7 @@
     {
      "label": "complain about being asked to review the app",
      "n": 1,
-     "of": 2775,
+     "of": 2768,
      "where": "Play reviews of any rating",
      "last_90": 0
     }
@@ -1892,17 +1889,17 @@
    ]
   },
   "R8": {
-   "n": 113,
-   "share_pct": 16.4,
-   "ios_share_pct": 12.5,
-   "rating_lift": 0.033,
+   "n": 112,
+   "share_pct": 16.5,
+   "ios_share_pct": 12.9,
+   "rating_lift": 0.034,
    "patterns": [
     {
      "label": "mention the helpdesk, helpline or customer support",
      "n": 30,
-     "of": 691,
+     "of": 677,
      "where": "low-star Play reviews",
-     "last_90": 8
+     "last_90": 6
     }
    ],
    "quotes": [
@@ -1930,22 +1927,22 @@
    ]
   },
   "R9": {
-   "n": 78,
-   "share_pct": 11.3,
-   "ios_share_pct": 5.3,
+   "n": 77,
+   "share_pct": 11.4,
+   "ios_share_pct": 5.4,
    "rating_lift": 0.023,
    "patterns": [
     {
      "label": "mention calling the driver",
      "n": 39,
-     "of": 691,
+     "of": 677,
      "where": "low-star Play reviews",
-     "last_90": 7
+     "last_90": 6
     },
     {
      "label": "want to see co-passengers or their pickup points",
      "n": 5,
-     "of": 691,
+     "of": 677,
      "where": "low-star Play reviews",
      "last_90": 0
     }
@@ -1982,8 +1979,8 @@
    "patterns": [
     {
      "label": "mention a no-show",
-     "n": 18,
-     "of": 691,
+     "n": 17,
+     "of": 677,
      "where": "low-star Play reviews",
      "last_90": 3
     }
@@ -2013,9 +2010,9 @@
    ]
   },
   "R11": {
-   "n": 61,
-   "share_pct": 8.8,
-   "ios_share_pct": 8.6,
+   "n": 58,
+   "share_pct": 8.6,
+   "ios_share_pct": 8.8,
    "rating_lift": 0.018,
    "patterns": [],
    "quotes": [
@@ -2044,7 +2041,7 @@
   }
  },
  "reply_queue": {
-  "waiting": 673,
+  "waiting": 659,
   "shown": [
    {
     "reviewId": "7a6441a0-2383-4dd7-83f7-8d54c4af8111",
@@ -2331,42 +2328,42 @@
  "stages": [
   {
    "id": "other",
-   "n": 209,
-   "share_pct": 30.2
+   "n": 203,
+   "share_pct": 30.0
   },
   {
    "id": "access",
-   "n": 152,
-   "share_pct": 22.0
+   "n": 150,
+   "share_pct": 22.2
   },
   {
    "id": "ride",
-   "n": 71,
+   "n": 70,
    "share_pct": 10.3
   },
   {
    "id": "app_general",
-   "n": 61,
-   "share_pct": 8.8
+   "n": 60,
+   "share_pct": 8.9
   },
   {
    "id": "booking",
-   "n": 61,
-   "share_pct": 8.8
+   "n": 58,
+   "share_pct": 8.6
   },
   {
    "id": "support",
    "n": 42,
-   "share_pct": 6.1
-  },
-  {
-   "id": "tracking",
-   "n": 39,
-   "share_pct": 5.6
+   "share_pct": 6.2
   },
   {
    "id": "trip_info",
    "n": 39,
+   "share_pct": 5.8
+  },
+  {
+   "id": "tracking",
+   "n": 38,
    "share_pct": 5.6
   },
   {
@@ -2383,45 +2380,45 @@
  "owners": [
   {
    "id": "app",
-   "n": 370,
-   "share_pct": 53.5
+   "n": 364,
+   "share_pct": 53.8
   },
   {
    "id": "unclear",
-   "n": 184,
-   "share_pct": 26.6
+   "n": 178,
+   "share_pct": 26.3
   },
   {
    "id": "ops",
-   "n": 117,
-   "share_pct": 16.9
+   "n": 116,
+   "share_pct": 17.1
   },
   {
    "id": "policy",
-   "n": 20,
-   "share_pct": 2.9
+   "n": 19,
+   "share_pct": 2.8
   }
  ],
  "owners_of_specific": [
   {
    "id": "app",
-   "n": 370,
+   "n": 364,
    "share_pct": 74.4
   },
   {
    "id": "ops",
-   "n": 107,
-   "share_pct": 21.5
+   "n": 106,
+   "share_pct": 21.7
   },
   {
    "id": "policy",
-   "n": 20,
-   "share_pct": 4.0
+   "n": 19,
+   "share_pct": 3.9
   }
  ],
  "after_update": {
   "n": 27,
-  "share_pct": 3.9
+  "share_pct": 4.0
  },
  "safety": [
   {
@@ -2612,15 +2609,6 @@
    "theme": "support_unreachable",
    "replied": false,
    "text": "SOS doesn't works"
-  },
-  {
-   "reviewId": "c58a0750-a8fa-4ab7-be5a-f41475db184a",
-   "source": "play",
-   "date": "2025-11-18",
-   "score": 1,
-   "theme": "generic_negative",
-   "replied": false,
-   "text": "safety concerns"
   }
  ],
  "new_ratings": null,

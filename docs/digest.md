@@ -1,14 +1,14 @@
-# How are our Play Store ratings? (2026-11-14)
+# How are our Play Store ratings? (2026-11-21)
 
 **4.64 on the Indian listing**, 4.32 on the lowest listing (United States), 4.75 on iOS.
-In the last 30 days 28.6% of 192 written reviews were 1-2 star, in line with the 12-month figure of 27.1%.
-The biggest named problem in the last 90 days is "App won't open or crashes" (15.3% of low-star reviews).
+In the last 30 days 27.8% of 180 written reviews were 1-2 star, in line with the 12-month figure of 27.0%.
+The biggest named problem in the last 90 days is "App won't open or crashes" (16.7% of low-star reviews).
 
 ## Needs attention
 
-- "App won't open or crashes" is 15.3% of low-star reviews in the last 90 days, up from 5.6% before.
-- 18 safety-flagged Play reviews in the last 12 months have no reply.
-- 82 new low-star reviews are waiting for a theme label.
+- "App won't open or crashes" is 16.7% of low-star reviews in the last 90 days, up from 5.6% before.
+- 17 safety-flagged Play reviews in the last 12 months have no reply.
+- 92 new low-star reviews are waiting for a theme label.
 
 ## Listings by country
 
@@ -16,10 +16,10 @@ The biggest named problem in the last 90 days is "App won't open or crashes" (15
 |---|---|---|
 | United States | 4.32 | 11.9% |
 | United Kingdom | 4.49 | 10.3% |
-| Philippines | 4.52 | 9.0% |
-| India | 4.64 | 6.3% |
+| Philippines | 4.53 | 8.9% |
+| India | 4.64 | 6.4% |
+| Sri Lanka | 4.65 | 3.8% |
 | Singapore | 4.65 | 6.6% |
-| Sri Lanka | 4.66 | 3.8% |
 | South Africa | 4.69 | 4.9% |
 
 The star mix of newly added ratings appears here once two snapshots a week apart exist.
@@ -28,29 +28,29 @@ The star mix of newly added ratings appears here once two snapshots a week apart
 
 | Period | Reviews | Average | 1-2 star |
 |---|---|---|---|
-| Last 30 days | 192 | 3.8 | 28.6% |
-| Last 90 days | 671 | 3.85 | 27.6% |
-| Last 12 months | 2,775 | 3.84 | 27.1% |
-| All time | 24,539 | 3.61 | 30.9% |
+| Last 30 days | 180 | 3.83 | 27.8% |
+| Last 90 days | 648 | 3.86 | 27.3% |
+| Last 12 months | 2,768 | 3.85 | 27.0% |
+| All time | 24,573 | 3.61 | 30.9% |
 
 ## What low-star reviews are about
 
 | Theme | Last 90 days | Before that | 12-month share |
 |---|---|---|---|
-| App won't open or crashes | 15.3% | 5.6% | 7.4% |
-| Can't reach support or give feedback | 8.1% | 5.6% | 6.1% |
-| Login OTP never arrives | 7.3% | 7.6% | 7.5% |
-| Tracking and ETA inaccurate | 7.3% | 5.3% | 5.6% |
-| Route too long or pickup too early | 7.3% | 4.2% | 4.8% |
-| Forced prompts and pop-ups | 6.5% | 5.3% | 5.5% |
-| Driver conduct | 4.8% | 1.4% | 2.0% |
-| Slow or hangs | 4.0% | 4.1% | 4.1% |
-| Booking fails or confuses | 3.2% | 4.6% | 4.3% |
-| Cab late or missing | 3.2% | 3.5% | 3.5% |
+| App won't open or crashes | 16.7% | 5.6% | 7.4% |
+| Login OTP never arrives | 8.3% | 7.6% | 7.7% |
+| Can't reach support or give feedback | 8.3% | 5.8% | 6.2% |
+| Tracking and ETA inaccurate | 6.5% | 5.4% | 5.6% |
+| Forced prompts and pop-ups | 6.5% | 5.4% | 5.6% |
+| Route too long or pickup too early | 4.6% | 4.7% | 4.7% |
+| Driver conduct | 4.6% | 1.6% | 2.1% |
+| Slow or hangs | 3.7% | 4.0% | 4.0% |
+| Cab late or missing | 3.7% | 3.5% | 3.5% |
+| Interface or redesign disliked | 3.7% | 3.2% | 3.2% |
 
 ## Complaints that fit no theme
 
-4 of 691 low-star reviews in 12 months (0.6%); 0.0% in the last 90 days.
+4 of 677 low-star reviews in 12 months (0.6%); 0.0% in the last 90 days.
 
 - driver call fails: 4 (0 in the last 90 days)
 
@@ -62,15 +62,15 @@ The star mix of newly added ratings appears here once two snapshots a week apart
 
 | Version | First seen | Reviews | 1-2 star |
 |---|---|---|---|
-| 12.18.0 | 2026-08-21 | 65 | 20.0% |
-| 12.18.1 | 2026-09-09 | 94 | 26.6% |
+| 12.18.1 | 2026-09-09 | 95 | 27.4% |
 | 12.19.0 | 2026-09-21 | 124 | 30.6% |
 | 12.20.0 | 2026-10-06 | 107 | 26.2% |
-| 12.21.0 | 2026-10-23 | 61 | 27.9% |
+| 12.21.0 | 2026-10-23 | 65 | 27.7% |
+| 12.22.0 | 2026-11-08 | 36 | 16.7% |
 
 ## Replies
 
-20 of 752 low-star reviews in the last 12 months have a developer reply (2.7%). 673 are waiting; the newest 20, each with a draft reply, are in the report.
+20 of 746 low-star reviews in the last 12 months have a developer reply (2.7%). 659 are waiting; the newest 20, each with a draft reply, are in the report.
 
 ## Action plan
 
@@ -86,4 +86,4 @@ The star mix of newly added ratings appears here once two snapshots a week apart
 - R10 (90 days): Make no-shows fair and unsurprising
 - R11 (90 days): Close the booking and address traps
 
-Generated 2026-11-16 11:55:59 UTC from 24,539 reviews. Full report: index.html.
+Generated 2026-11-23 13:30:36 UTC from 24,573 reviews. Full report: index.html.
