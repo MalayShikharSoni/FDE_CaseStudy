@@ -1,44 +1,44 @@
 {
- "generated_at": "2026-11-30 14:14:55 UTC",
+ "generated_at": "2026-12-07 14:01:11 UTC",
  "app": {
   "id": "com.moveinsync.ets",
   "name": "MoveInSync (employee app)",
-  "version": "12.23.0",
-  "snapshot_at": "2026-11-30 14:14:10"
+  "version": "12.24.0",
+  "snapshot_at": "2026-12-07 14:00:27"
  },
  "window": {
-  "from": "2025-11-28",
-  "to": "2026-11-28",
+  "from": "2025-12-05",
+  "to": "2026-12-05",
   "days": 365
  },
  "ratings": {
-  "ratings": 116588,
-  "avg": 4.643,
+  "ratings": 116730,
+  "avg": 4.641,
   "pct_by_star": [
    6.4,
    0.7,
    1.0,
-   6.0,
+   5.9,
    85.9
   ],
-  "low_ratings": 8286,
-  "low_avg": 1.104,
+  "low_ratings": 8383,
+  "low_avg": 1.103,
   "avg_without_1_star": 4.891,
-  "score": 4.643,
+  "score": 4.641,
   "histogram": [
-   7424,
-   862,
-   1174,
-   6998,
-   100130
+   7519,
+   864,
+   1197,
+   6883,
+   100267
   ],
-  "written_reviews": 23883
+  "written_reviews": 23903
  },
  "ios": {
   "score": 4.75,
-  "ratings": 62592,
-  "version": "10.54.0",
-  "gap": 0.108
+  "ratings": 63092,
+  "version": "10.54.1",
+  "gap": 0.11
  },
  "countries": [
   {
@@ -47,7 +47,7 @@
    "pct_1": 11.9,
    "pct_low": 12.7,
    "country_reviews": 100,
-   "pulled_at": "2026-11-30 14:14:12"
+   "pulled_at": "2026-12-07 14:00:29"
   },
   {
    "country": "gb",
@@ -55,23 +55,31 @@
    "pct_1": 10.3,
    "pct_low": 10.3,
    "country_reviews": 26,
-   "pulled_at": "2026-11-30 14:14:18"
+   "pulled_at": "2026-12-07 14:00:34"
   },
   {
    "country": "ph",
-   "score": 4.53,
-   "pct_1": 8.9,
-   "pct_low": 11.3,
+   "score": 4.54,
+   "pct_1": 8.8,
+   "pct_low": 11.1,
    "country_reviews": 285,
-   "pulled_at": "2026-11-30 14:14:14"
+   "pulled_at": "2026-12-07 14:00:30"
   },
   {
    "country": "in",
    "score": 4.64,
    "pct_1": 6.4,
    "pct_low": 7.1,
-   "country_reviews": 23883,
-   "pulled_at": "2026-11-30 14:14:11"
+   "country_reviews": 23903,
+   "pulled_at": "2026-12-07 14:00:28"
+  },
+  {
+   "country": "za",
+   "score": 4.64,
+   "pct_1": 5.9,
+   "pct_low": 7.8,
+   "country_reviews": 191,
+   "pulled_at": "2026-12-07 14:00:32"
   },
   {
    "country": "lk",
@@ -79,7 +87,7 @@
    "pct_1": 3.8,
    "pct_low": 3.8,
    "country_reviews": 48,
-   "pulled_at": "2026-11-30 14:14:19"
+   "pulled_at": "2026-12-07 14:00:35"
   },
   {
    "country": "sg",
@@ -87,15 +95,7 @@
    "pct_1": 6.5,
    "pct_low": 6.5,
    "country_reviews": 13,
-   "pulled_at": "2026-11-30 14:14:21"
-  },
-  {
-   "country": "za",
-   "score": 4.69,
-   "pct_1": 5.0,
-   "pct_low": 6.9,
-   "country_reviews": 190,
-   "pulled_at": "2026-11-30 14:14:16"
+   "pulled_at": "2026-12-07 14:00:37"
   }
  ],
  "other_apps": [
@@ -104,7 +104,7 @@
    "name": "MoveInSync Partner Lite (driver app)",
    "role": "driver",
    "score": 4.24,
-   "ratings": 723
+   "ratings": 728
   },
   {
    "id": "com.moveinsync.driver.dco",
@@ -117,49 +117,41 @@
    "id": "field.moveinsync.ets",
    "name": "MoveInSync Field app",
    "role": "field",
-   "score": 4,
-   "ratings": 28
+   "score": 4.034483,
+   "ratings": 29
   }
  ],
  "reviews": {
-  "pulled": 24604,
+  "pulled": 24627,
   "lifetime": {
-   "n": 24604,
+   "n": 24627,
    "avg": 3.61,
    "pct_1": 26.1,
-   "pct_low": 30.8,
+   "pct_low": 30.9,
    "pct_5": 53.3
   },
   "last_365": {
-   "n": 2769,
-   "avg": 3.86,
-   "pct_1": 23.7,
-   "pct_low": 26.7,
-   "pct_5": 65.2
+   "n": 2745,
+   "avg": 3.85,
+   "pct_1": 23.8,
+   "pct_low": 26.9,
+   "pct_5": 65.0
   },
   "last_90": {
-   "n": 629,
-   "avg": 3.87,
-   "pct_1": 23.7,
-   "pct_low": 26.9,
-   "pct_5": 66.8
+   "n": 605,
+   "avg": 3.85,
+   "pct_1": 24.3,
+   "pct_low": 27.6,
+   "pct_5": 66.1
   },
   "last_30": {
-   "n": 167,
-   "avg": 3.99,
-   "pct_1": 19.8,
-   "pct_low": 23.4,
-   "pct_5": 68.3
+   "n": 140,
+   "avg": 3.88,
+   "pct_1": 22.9,
+   "pct_low": 26.4,
+   "pct_5": 66.4
   },
   "monthly": [
-   {
-    "month": "2024-12",
-    "n": 208,
-    "avg": 3.77,
-    "pct_1": 25.0,
-    "pct_low": 27.4,
-    "pct_5": 58.7
-   },
    {
     "month": "2025-01",
     "n": 290,
@@ -290,11 +282,11 @@
    },
    {
     "month": "2026-05",
-    "n": 243,
-    "avg": 3.99,
-    "pct_1": 21.0,
-    "pct_low": 22.2,
-    "pct_5": 67.9
+    "n": 241,
+    "avg": 4.0,
+    "pct_1": 20.7,
+    "pct_low": 22.0,
+    "pct_5": 68.5
    },
    {
     "month": "2026-06",
@@ -338,27 +330,35 @@
    },
    {
     "month": "2026-11",
-    "n": 156,
-    "avg": 3.96,
-    "pct_1": 20.5,
-    "pct_low": 24.4,
-    "pct_5": 67.3
+    "n": 160,
+    "avg": 3.94,
+    "pct_1": 20.6,
+    "pct_low": 25.0,
+    "pct_5": 66.9
+   },
+   {
+    "month": "2026-12",
+    "n": 22,
+    "avg": 3.05,
+    "pct_1": 45.5,
+    "pct_low": 45.5,
+    "pct_5": 45.5
    }
   ]
  },
  "versions": [
   {
    "version": "12.7.2",
-   "first_seen": "2025-12-01",
-   "n": 93,
-   "avg": 3.62,
-   "pct_1": 28.0,
-   "pct_low": 33.3,
-   "pct_5": 58.1,
+   "first_seen": "2025-12-05",
+   "n": 68,
+   "avg": 3.5,
+   "pct_1": 30.9,
+   "pct_low": 36.8,
+   "pct_5": 55.9,
    "worse": false,
    "top_themes": [
-    "trip_details",
-    "app_wont_open"
+    "app_wont_open",
+    "trip_details"
    ]
   },
   {
@@ -503,11 +503,11 @@
   {
    "version": "12.12.0",
    "first_seen": "2026-04-27",
-   "n": 70,
+   "n": 69,
    "avg": 3.96,
-   "pct_1": 22.9,
-   "pct_low": 22.9,
-   "pct_5": 68.6,
+   "pct_1": 23.2,
+   "pct_low": 23.2,
+   "pct_5": 69.6,
    "worse": false,
    "top_themes": [
     "forced_prompts",
@@ -713,22 +713,22 @@
   {
    "version": "12.21.0",
    "first_seen": "2026-10-23",
-   "n": 65,
-   "avg": 3.85,
-   "pct_1": 20.0,
-   "pct_low": 27.7,
-   "pct_5": 63.1,
+   "n": 66,
+   "avg": 3.8,
+   "pct_1": 21.2,
+   "pct_low": 28.8,
+   "pct_5": 62.1,
    "worse": false,
    "top_themes": []
   },
   {
    "version": "12.22.0",
    "first_seen": "2026-11-08",
-   "n": 53,
-   "avg": 4.42,
-   "pct_1": 11.3,
-   "pct_low": 13.2,
-   "pct_5": 79.2,
+   "n": 55,
+   "avg": 4.31,
+   "pct_1": 12.7,
+   "pct_low": 16.4,
+   "pct_5": 76.4,
    "worse": false,
    "top_themes": []
   }
@@ -737,7 +737,7 @@
   "by_score": [
    {
     "score": 1,
-    "n": 655,
+    "n": 654,
     "replied": 11,
     "pct": 1.7
    },
@@ -749,41 +749,41 @@
    },
    {
     "score": 3,
-    "n": 66,
+    "n": 67,
     "replied": 1,
     "pct": 1.5
    },
    {
     "score": 4,
-    "n": 158,
+    "n": 155,
     "replied": 2,
     "pct": 1.3
    },
    {
     "score": 5,
-    "n": 1806,
+    "n": 1785,
     "replied": 22,
     "pct": 1.2
    }
   ],
   "replies": 40,
-  "low_n": 739,
+  "low_n": 738,
   "low_replied": 15,
   "low_pct": 2.0,
   "to_positive_pct": 60.0,
   "median_lag_hours": 6.9
  },
  "labelling": {
-  "in_scope": 988,
-  "labelled": 889,
-  "pending": 99,
+  "in_scope": 991,
+  "labelled": 876,
+  "pending": 115,
   "by": {
-   "claude-code": 889
+   "claude-code": 876
   },
-  "play_low": 666,
-  "ios_low": 146,
-  "specific": 479,
-  "specific_pct": 71.9
+  "play_low": 654,
+  "ios_low": 145,
+  "specific": 471,
+  "specific_pct": 72.0
  },
  "themes": [
   {
@@ -791,19 +791,19 @@
    "stage": "other",
    "definition": "Negative with no usable detail.",
    "provisional": false,
-   "n": 181,
-   "mentions": 181,
-   "share_pct": 27.2,
+   "n": 177,
+   "mentions": 177,
+   "share_pct": 27.1,
    "share_of_specific_pct": null,
    "owners": {
-    "unclear": 171,
+    "unclear": 167,
     "ops": 10
    },
    "after_update": 5,
    "safety": 0,
-   "recent_share_pct": 20.8,
-   "earlier_share_pct": 28.2,
-   "ios_share_pct": 9.6,
+   "recent_share_pct": 22.9,
+   "earlier_share_pct": 27.7,
+   "ios_share_pct": 9.7,
    "rating_lift": 0.056,
    "quotes": [
     {
@@ -834,18 +834,18 @@
    "stage": "access",
    "definition": "Cannot log in or register because the OTP never arrives (SMS, email or WhatsApp), or login is rejected.",
    "provisional": false,
-   "n": 51,
-   "mentions": 55,
-   "share_pct": 7.7,
+   "n": 50,
+   "mentions": 54,
+   "share_pct": 7.6,
    "share_of_specific_pct": 10.6,
    "owners": {
-    "app": 51
+    "app": 50
    },
    "after_update": 0,
    "safety": 0,
-   "recent_share_pct": 9.4,
-   "earlier_share_pct": 7.4,
-   "ios_share_pct": 13.0,
+   "recent_share_pct": 6.0,
+   "earlier_share_pct": 7.9,
+   "ios_share_pct": 13.1,
    "rating_lift": 0.016,
    "quotes": [
     {
@@ -878,16 +878,16 @@
    "provisional": false,
    "n": 48,
    "mentions": 50,
-   "share_pct": 7.2,
-   "share_of_specific_pct": 10.0,
+   "share_pct": 7.3,
+   "share_of_specific_pct": 10.2,
    "owners": {
     "app": 48
    },
    "after_update": 2,
    "safety": 0,
-   "recent_share_pct": 17.7,
-   "earlier_share_pct": 5.4,
-   "ios_share_pct": 32.9,
+   "recent_share_pct": 18.1,
+   "earlier_share_pct": 5.8,
+   "ios_share_pct": 33.1,
    "rating_lift": 0.015,
    "quotes": [
     {
@@ -920,18 +920,18 @@
    "provisional": false,
    "n": 40,
    "mentions": 64,
-   "share_pct": 6.0,
-   "share_of_specific_pct": 8.4,
+   "share_pct": 6.1,
+   "share_of_specific_pct": 8.5,
    "owners": {
     "ops": 28,
     "app": 12
    },
    "after_update": 0,
    "safety": 3,
-   "recent_share_pct": 7.3,
-   "earlier_share_pct": 5.8,
+   "recent_share_pct": 6.0,
+   "earlier_share_pct": 6.1,
    "ios_share_pct": 4.8,
-   "rating_lift": 0.012,
+   "rating_lift": 0.013,
    "quotes": [
     {
      "reviewId": "e074d3ae-507e-40ba-9620-d2f1ea56878a",
@@ -961,18 +961,18 @@
    "stage": "trip_info",
    "definition": "Pickup time, cab number, driver contact or co-passenger details are missing, wrong or keep changing in the app.",
    "provisional": false,
-   "n": 37,
-   "mentions": 46,
-   "share_pct": 5.6,
-   "share_of_specific_pct": 7.7,
+   "n": 36,
+   "mentions": 45,
+   "share_pct": 5.5,
+   "share_of_specific_pct": 7.6,
    "owners": {
-    "app": 36,
+    "app": 35,
     "policy": 1
    },
    "after_update": 3,
    "safety": 1,
-   "recent_share_pct": 1.0,
-   "earlier_share_pct": 6.3,
+   "recent_share_pct": 1.2,
+   "earlier_share_pct": 6.1,
    "ios_share_pct": 0.7,
    "rating_lift": 0.011,
    "quotes": [
@@ -1000,63 +1000,21 @@
    ]
   },
   {
-   "id": "tracking_eta",
-   "stage": "tracking",
-   "definition": "Live vehicle location is stale or wrong, the ETA is inaccurate, or tracking will not load.",
-   "provisional": false,
-   "n": 37,
-   "mentions": 45,
-   "share_pct": 5.6,
-   "share_of_specific_pct": 7.7,
-   "owners": {
-    "app": 37
-   },
-   "after_update": 2,
-   "safety": 0,
-   "recent_share_pct": 6.2,
-   "earlier_share_pct": 5.4,
-   "ios_share_pct": 4.8,
-   "rating_lift": 0.011,
-   "quotes": [
-    {
-     "reviewId": "6c2c9546-09f9-460d-a61a-0fbe76078cd9",
-     "date": "2026-07-01",
-     "score": 1,
-     "version": "12.14.1",
-     "text": "The GPS tracking system is very slow, and the pickup and drop timings are frequently incorrect. Additionally, the live location of other users is often not visible. Due to these issues, we are unable to determine the correct vehicle location, which is causing inconvenience. Kindly investigate and resolve these issues as soon as possible."
-    },
-    {
-     "reviewId": "ab903be6-868c-4b3d-b04d-23759e8dca1d",
-     "date": "2026-02-13",
-     "score": 1,
-     "version": "12.9.4",
-     "text": "using from 5 year this app it doesn't show time of traffic, route delay problem, does not have proper timings if you use this app you will be late at office or any place you want to go on time."
-    },
-    {
-     "reviewId": "3dd690b4-b55f-433c-8a86-1497f0ef0439",
-     "date": "2026-06-08",
-     "score": 1,
-     "version": "12.13.1",
-     "text": "It has a very pathetic real time tracking of allocated cabs. In addition to that, sometimes when the cab driver enters the pin, it does not work."
-    }
-   ]
-  },
-  {
    "id": "forced_prompts",
    "stage": "app_general",
    "definition": "The app forces something before it lets the user continue - mandatory trip rating, pop-ups that will not close, a disclaimer on every open, repeated permission requests, notification spam.",
    "provisional": false,
-   "n": 37,
-   "mentions": 40,
-   "share_pct": 5.6,
-   "share_of_specific_pct": 7.7,
+   "n": 36,
+   "mentions": 39,
+   "share_pct": 5.5,
+   "share_of_specific_pct": 7.6,
    "owners": {
-    "app": 37
+    "app": 36
    },
    "after_update": 2,
    "safety": 1,
-   "recent_share_pct": 7.3,
-   "earlier_share_pct": 5.3,
+   "recent_share_pct": 8.4,
+   "earlier_share_pct": 5.1,
    "ios_share_pct": 6.2,
    "rating_lift": 0.011,
    "quotes": [
@@ -1084,20 +1042,62 @@
    ]
   },
   {
+   "id": "tracking_eta",
+   "stage": "tracking",
+   "definition": "Live vehicle location is stale or wrong, the ETA is inaccurate, or tracking will not load.",
+   "provisional": false,
+   "n": 35,
+   "mentions": 42,
+   "share_pct": 5.4,
+   "share_of_specific_pct": 7.4,
+   "owners": {
+    "app": 35
+   },
+   "after_update": 2,
+   "safety": 0,
+   "recent_share_pct": 7.2,
+   "earlier_share_pct": 5.1,
+   "ios_share_pct": 4.8,
+   "rating_lift": 0.011,
+   "quotes": [
+    {
+     "reviewId": "6c2c9546-09f9-460d-a61a-0fbe76078cd9",
+     "date": "2026-07-01",
+     "score": 1,
+     "version": "12.14.1",
+     "text": "The GPS tracking system is very slow, and the pickup and drop timings are frequently incorrect. Additionally, the live location of other users is often not visible. Due to these issues, we are unable to determine the correct vehicle location, which is causing inconvenience. Kindly investigate and resolve these issues as soon as possible."
+    },
+    {
+     "reviewId": "ab903be6-868c-4b3d-b04d-23759e8dca1d",
+     "date": "2026-02-13",
+     "score": 1,
+     "version": "12.9.4",
+     "text": "using from 5 year this app it doesn't show time of traffic, route delay problem, does not have proper timings if you use this app you will be late at office or any place you want to go on time."
+    },
+    {
+     "reviewId": "3dd690b4-b55f-433c-8a86-1497f0ef0439",
+     "date": "2026-06-08",
+     "score": 1,
+     "version": "12.13.1",
+     "text": "It has a very pathetic real time tracking of allocated cabs. In addition to that, sometimes when the cab driver enters the pin, it does not work."
+    }
+   ]
+  },
+  {
    "id": "routing_time",
    "stage": "ride",
    "definition": "Route is too long, passengers are clubbed badly, pickup order makes no sense, or pickup is set far too early.",
    "provisional": false,
    "n": 32,
    "mentions": 37,
-   "share_pct": 4.8,
-   "share_of_specific_pct": 6.7,
+   "share_pct": 4.9,
+   "share_of_specific_pct": 6.8,
    "owners": {
     "ops": 32
    },
    "after_update": 0,
    "safety": 1,
-   "recent_share_pct": 4.2,
+   "recent_share_pct": 4.8,
    "earlier_share_pct": 4.9,
    "ios_share_pct": 3.4,
    "rating_lift": 0.01,
@@ -1126,20 +1126,62 @@
    ]
   },
   {
+   "id": "slow_performance",
+   "stage": "access",
+   "definition": "App is slow, hangs, takes long to load, or uses too much battery or storage. It opens, but badly.",
+   "provisional": false,
+   "n": 27,
+   "mentions": 35,
+   "share_pct": 4.1,
+   "share_of_specific_pct": 5.7,
+   "owners": {
+    "app": 27
+   },
+   "after_update": 2,
+   "safety": 0,
+   "recent_share_pct": 3.6,
+   "earlier_share_pct": 4.2,
+   "ios_share_pct": 4.1,
+   "rating_lift": 0.009,
+   "quotes": [
+    {
+     "reviewId": "5fc8ad90-05c4-45e6-b4ad-67d7b9949b29",
+     "date": "2025-12-17",
+     "score": 1,
+     "version": "12.8",
+     "text": "The app takes too long to load, and the latency is far too high. In areas with low internet speeds where other apps still function properly, this app fails to load entirely. Overall, using it is a very frustrating experience."
+    },
+    {
+     "reviewId": "6dcbea8e-787b-4c8d-a1d1-a0bb7ded9121",
+     "date": "2026-05-17",
+     "score": 1,
+     "version": "12.12.3",
+     "text": "Very slow, timetaking and does not support fingerprint login, also it does not save login info"
+    },
+    {
+     "reviewId": "93f3c4e5-dc0d-4543-8568-16c9b40c9216",
+     "date": "2026-06-23",
+     "score": 1,
+     "version": "12.14.0",
+     "text": "most of the time app keeps loading even in good internet connectivity."
+    }
+   ]
+  },
+  {
    "id": "booking_flow",
    "stage": "booking",
    "definition": "Cannot complete a booking because of an error, a disabled button, a wrong default, or a confusing booking screen.",
    "provisional": false,
-   "n": 28,
-   "mentions": 36,
-   "share_pct": 4.2,
-   "share_of_specific_pct": 5.8,
+   "n": 27,
+   "mentions": 34,
+   "share_pct": 4.1,
+   "share_of_specific_pct": 5.7,
    "owners": {
-    "app": 28
+    "app": 27
    },
    "after_update": 3,
    "safety": 0,
-   "recent_share_pct": 3.1,
+   "recent_share_pct": 2.4,
    "earlier_share_pct": 4.4,
    "ios_share_pct": 3.4,
    "rating_lift": 0.009,
@@ -1168,65 +1210,23 @@
    ]
   },
   {
-   "id": "slow_performance",
-   "stage": "access",
-   "definition": "App is slow, hangs, takes long to load, or uses too much battery or storage. It opens, but badly.",
-   "provisional": false,
-   "n": 27,
-   "mentions": 35,
-   "share_pct": 4.1,
-   "share_of_specific_pct": 5.6,
-   "owners": {
-    "app": 27
-   },
-   "after_update": 2,
-   "safety": 0,
-   "recent_share_pct": 3.1,
-   "earlier_share_pct": 4.2,
-   "ios_share_pct": 4.1,
-   "rating_lift": 0.008,
-   "quotes": [
-    {
-     "reviewId": "5fc8ad90-05c4-45e6-b4ad-67d7b9949b29",
-     "date": "2025-12-17",
-     "score": 1,
-     "version": "12.8",
-     "text": "The app takes too long to load, and the latency is far too high. In areas with low internet speeds where other apps still function properly, this app fails to load entirely. Overall, using it is a very frustrating experience."
-    },
-    {
-     "reviewId": "6dcbea8e-787b-4c8d-a1d1-a0bb7ded9121",
-     "date": "2026-05-17",
-     "score": 1,
-     "version": "12.12.3",
-     "text": "Very slow, timetaking and does not support fingerprint login, also it does not save login info"
-    },
-    {
-     "reviewId": "93f3c4e5-dc0d-4543-8568-16c9b40c9216",
-     "date": "2026-06-23",
-     "score": 1,
-     "version": "12.14.0",
-     "text": "most of the time app keeps loading even in good internet connectivity."
-    }
-   ]
-  },
-  {
    "id": "cab_late_or_missing",
    "stage": "ride",
    "definition": "Cab arrives late, is not allocated, or never comes.",
    "provisional": false,
    "n": 24,
    "mentions": 33,
-   "share_pct": 3.6,
-   "share_of_specific_pct": 5.0,
+   "share_pct": 3.7,
+   "share_of_specific_pct": 5.1,
    "owners": {
     "ops": 24
    },
    "after_update": 0,
    "safety": 2,
-   "recent_share_pct": 3.1,
+   "recent_share_pct": 3.6,
    "earlier_share_pct": 3.7,
-   "ios_share_pct": 2.7,
-   "rating_lift": 0.007,
+   "ios_share_pct": 2.8,
+   "rating_lift": 0.008,
    "quotes": [
     {
      "reviewId": "f1efcfec-bc78-443f-ae48-0084c6eb3946",
@@ -1258,15 +1258,15 @@
    "provisional": false,
    "n": 22,
    "mentions": 32,
-   "share_pct": 3.3,
-   "share_of_specific_pct": 4.6,
+   "share_pct": 3.4,
+   "share_of_specific_pct": 4.7,
    "owners": {
     "app": 22
    },
    "after_update": 5,
    "safety": 0,
-   "recent_share_pct": 3.1,
-   "earlier_share_pct": 3.3,
+   "recent_share_pct": 2.4,
+   "earlier_share_pct": 3.5,
    "ios_share_pct": 2.1,
    "rating_lift": 0.007,
    "quotes": [
@@ -1301,16 +1301,16 @@
    "n": 21,
    "mentions": 27,
    "share_pct": 3.2,
-   "share_of_specific_pct": 4.4,
+   "share_of_specific_pct": 4.5,
    "owners": {
     "app": 21
    },
    "after_update": 1,
    "safety": 1,
-   "recent_share_pct": 1.0,
+   "recent_share_pct": 1.2,
    "earlier_share_pct": 3.5,
    "ios_share_pct": 0.0,
-   "rating_lift": 0.006,
+   "rating_lift": 0.007,
    "quotes": [
     {
      "reviewId": "6855f79d-f54e-4ce7-9a7f-213677cec9d1",
@@ -1343,7 +1343,7 @@
    "n": 16,
    "mentions": 17,
    "share_pct": 2.4,
-   "share_of_specific_pct": 3.3,
+   "share_of_specific_pct": 3.4,
    "owners": {
     "app": 13,
     "policy": 3
@@ -1384,15 +1384,15 @@
    "definition": "Driver is rude, will not wait or call, drives unsafely, or the vehicle is in poor condition.",
    "provisional": false,
    "n": 14,
-   "mentions": 18,
+   "mentions": 17,
    "share_pct": 2.1,
-   "share_of_specific_pct": 2.9,
+   "share_of_specific_pct": 3.0,
    "owners": {
     "ops": 14
    },
    "after_update": 0,
    "safety": 6,
-   "recent_share_pct": 4.2,
+   "recent_share_pct": 4.8,
    "earlier_share_pct": 1.8,
    "ios_share_pct": 1.4,
    "rating_lift": 0.004,
@@ -1425,17 +1425,17 @@
    "stage": "booking",
    "definition": "Unhappy with a booking rule - cut-off time, how far ahead one can book, waitlist handling, cancellation limits.",
    "provisional": false,
-   "n": 13,
-   "mentions": 14,
-   "share_pct": 2.0,
-   "share_of_specific_pct": 2.7,
+   "n": 12,
+   "mentions": 13,
+   "share_pct": 1.8,
+   "share_of_specific_pct": 2.5,
    "owners": {
-    "policy": 13
+    "policy": 12
    },
    "after_update": 0,
    "safety": 0,
    "recent_share_pct": 0.0,
-   "earlier_share_pct": 2.3,
+   "earlier_share_pct": 2.1,
    "ios_share_pct": 1.4,
    "rating_lift": 0.004,
    "quotes": [
@@ -1478,8 +1478,8 @@
    },
    "after_update": 0,
    "safety": 1,
-   "recent_share_pct": 2.1,
-   "earlier_share_pct": 1.6,
+   "recent_share_pct": 1.2,
+   "earlier_share_pct": 1.8,
    "ios_share_pct": 0.0,
    "rating_lift": 0.003,
    "quotes": [
@@ -1520,9 +1520,9 @@
    },
    "after_update": 0,
    "safety": 0,
-   "recent_share_pct": 1.0,
-   "earlier_share_pct": 1.8,
-   "ios_share_pct": 2.1,
+   "recent_share_pct": 0.0,
+   "earlier_share_pct": 1.9,
+   "ios_share_pct": 1.4,
    "rating_lift": 0.003,
    "quotes": [
     {
@@ -1549,22 +1549,42 @@
    ]
   },
   {
+   "id": "not_a_complaint",
+   "stage": "other",
+   "definition": "The text is positive or neutral despite the low star rating (a mis-tap, or praise with a low score).",
+   "provisional": false,
+   "n": 6,
+   "mentions": 6,
+   "share_pct": 0.9,
+   "share_of_specific_pct": null,
+   "owners": {
+    "unclear": 6
+   },
+   "after_update": 0,
+   "safety": 0,
+   "recent_share_pct": 3.6,
+   "earlier_share_pct": 0.5,
+   "ios_share_pct": 0.0,
+   "rating_lift": 0.002,
+   "quotes": []
+  },
+  {
    "id": "boarding",
    "stage": "boarding",
    "definition": "Trouble at the point of boarding - boarding OTP/PIN, QR scan, check-in, or extra steps before the OTP is shown.",
    "provisional": false,
-   "n": 6,
-   "mentions": 9,
-   "share_pct": 0.9,
-   "share_of_specific_pct": 1.3,
+   "n": 5,
+   "mentions": 8,
+   "share_pct": 0.8,
+   "share_of_specific_pct": 1.1,
    "owners": {
-    "app": 6
+    "app": 5
    },
    "after_update": 2,
    "safety": 0,
-   "recent_share_pct": 2.1,
-   "earlier_share_pct": 0.7,
-   "ios_share_pct": 2.7,
+   "recent_share_pct": 2.4,
+   "earlier_share_pct": 0.5,
+   "ios_share_pct": 2.8,
    "rating_lift": 0.002,
    "quotes": [
     {
@@ -1589,26 +1609,6 @@
      "text": "This app is going from bad to horrible. The seat buckle verification is absolutely horrendous and the OTP keeps disappearing behind the seat belt check. To top it all, ads are being introduced. Why is there not some cache wherein a user has their ride details stored? instead it needs a network call every time you open the app which is annoying when you're underground without much internet"
     }
    ]
-  },
-  {
-   "id": "not_a_complaint",
-   "stage": "other",
-   "definition": "The text is positive or neutral despite the low star rating (a mis-tap, or praise with a low score).",
-   "provisional": false,
-   "n": 6,
-   "mentions": 6,
-   "share_pct": 0.9,
-   "share_of_specific_pct": null,
-   "owners": {
-    "unclear": 6
-   },
-   "after_update": 0,
-   "safety": 0,
-   "recent_share_pct": 3.1,
-   "earlier_share_pct": 0.5,
-   "ios_share_pct": 0.0,
-   "rating_lift": 0.002,
-   "quotes": []
   },
   {
    "id": "other",
@@ -1657,21 +1657,21 @@
   },
   "R2": {
    "n": 48,
-   "share_pct": 7.2,
-   "ios_share_pct": 32.9,
+   "share_pct": 7.3,
+   "ios_share_pct": 33.1,
    "rating_lift": 0.015,
    "patterns": [
     {
      "label": "mention the \"not downloaded / installed from Play Store\" message",
      "n": 8,
-     "of": 666,
+     "of": 654,
      "where": "low-star Play reviews",
      "last_90": 3
     },
     {
      "label": "name a specific phone or Android version that cannot open the app",
      "n": 7,
-     "of": 666,
+     "of": 654,
      "where": "low-star Play reviews",
      "last_90": 4
     }
@@ -1701,36 +1701,36 @@
    ]
   },
   "R3": {
-   "n": 37,
-   "share_pct": 5.6,
+   "n": 36,
+   "share_pct": 5.5,
    "ios_share_pct": 6.2,
    "rating_lift": 0.011,
    "patterns": [
     {
      "label": "object to a forced or repeated trip rating",
-     "n": 12,
-     "of": 666,
+     "n": 11,
+     "of": 654,
      "where": "low-star Play reviews",
      "last_90": 2
     },
     {
      "label": "object to accepting the transport policy or \"I agree\" repeatedly",
      "n": 6,
-     "of": 666,
+     "of": 654,
      "where": "low-star Play reviews",
      "last_90": 1
     },
     {
      "label": "object to notifications, pop-ups or banners",
      "n": 24,
-     "of": 666,
+     "of": 654,
      "where": "low-star Play reviews",
      "last_90": 6
     },
     {
      "label": "object to repeated permission requests",
      "n": 5,
-     "of": 666,
+     "of": 654,
      "where": "low-star Play reviews",
      "last_90": 1
     }
@@ -1768,17 +1768,17 @@
    "quotes": []
   },
   "R5": {
-   "n": 72,
-   "share_pct": 10.8,
-   "ios_share_pct": 13.0,
-   "rating_lift": 0.022,
+   "n": 71,
+   "share_pct": 10.9,
+   "ios_share_pct": 13.1,
+   "rating_lift": 0.023,
    "patterns": [
     {
      "label": "mention OTP",
-     "n": 49,
-     "of": 666,
+     "n": 48,
+     "of": 654,
      "where": "low-star Play reviews",
-     "last_90": 10
+     "last_90": 7
     }
    ],
    "quotes": [
@@ -1807,21 +1807,21 @@
   },
   "R6": {
    "n": 75,
-   "share_pct": 11.3,
-   "ios_share_pct": 37.0,
-   "rating_lift": 0.023,
+   "share_pct": 11.5,
+   "ios_share_pct": 37.2,
+   "rating_lift": 0.024,
    "patterns": [
     {
      "label": "(iOS) describe a crash while tracking or on the map",
      "n": 11,
-     "of": 146,
+     "of": 145,
      "where": "low-star iOS reviews",
      "last_90": 0
     },
     {
      "label": "(iOS) name an older iPhone or iOS version that stopped working",
      "n": 12,
-     "of": 146,
+     "of": 145,
      "where": "low-star iOS reviews",
      "last_90": 1
     }
@@ -1859,7 +1859,7 @@
     {
      "label": "complain about being asked to review the app",
      "n": 1,
-     "of": 2769,
+     "of": 2745,
      "where": "Play reviews of any rating",
      "last_90": 0
     }
@@ -1876,16 +1876,16 @@
   },
   "R8": {
    "n": 110,
-   "share_pct": 16.5,
-   "ios_share_pct": 12.3,
-   "rating_lift": 0.034,
+   "share_pct": 16.8,
+   "ios_share_pct": 12.4,
+   "rating_lift": 0.035,
    "patterns": [
     {
      "label": "mention the helpdesk, helpline or customer support",
      "n": 30,
-     "of": 666,
+     "of": 654,
      "where": "low-star Play reviews",
-     "last_90": 5
+     "last_90": 3
     }
    ],
    "quotes": [
@@ -1913,22 +1913,22 @@
    ]
   },
   "R9": {
-   "n": 74,
-   "share_pct": 11.1,
+   "n": 71,
+   "share_pct": 10.9,
    "ios_share_pct": 5.5,
    "rating_lift": 0.023,
    "patterns": [
     {
      "label": "mention calling the driver",
      "n": 39,
-     "of": 666,
+     "of": 654,
      "where": "low-star Play reviews",
      "last_90": 5
     },
     {
      "label": "want to see co-passengers or their pickup points",
      "n": 5,
-     "of": 666,
+     "of": 654,
      "where": "low-star Play reviews",
      "last_90": 0
     }
@@ -1966,9 +1966,9 @@
     {
      "label": "mention a no-show",
      "n": 17,
-     "of": 666,
+     "of": 654,
      "where": "low-star Play reviews",
-     "last_90": 3
+     "last_90": 2
     }
    ],
    "quotes": [
@@ -1996,10 +1996,10 @@
    ]
   },
   "R11": {
-   "n": 57,
-   "share_pct": 8.6,
-   "ios_share_pct": 8.9,
-   "rating_lift": 0.018,
+   "n": 55,
+   "share_pct": 8.4,
+   "ios_share_pct": 9.0,
+   "rating_lift": 0.017,
    "patterns": [],
    "quotes": [
     {
@@ -2027,8 +2027,18 @@
   }
  },
  "reply_queue": {
-  "waiting": 653,
+  "waiting": 641,
   "shown": [
+   {
+    "reviewId": "83febdcb-c401-47b6-a777-1dce8024e327",
+    "date": "2026-12-01",
+    "score": 1,
+    "version": "12.12.3",
+    "theme": "generic_negative",
+    "safety": false,
+    "text": "Worst Service Provider, super worst app every time just moving and moving. have already updated it many times.",
+    "draft": "We are sorry the app let you down. We would like to fix it, but need to know what went wrong: was it logging in, booking, tracking, or the cab itself? Please reply here or write to app@moveinsync.com."
+   },
    {
     "reviewId": "7a6441a0-2383-4dd7-83f7-8d54c4af8111",
     "date": "2026-10-16",
@@ -2218,16 +2228,6 @@
     "safety": false,
     "text": "I try to login to this app but it's not sending any otp to login without login how we can use this app 😤😤😤 technical team please check once about this issue",
     "draft": "Sorry you could not log in. An OTP that never arrives is usually one of two things: a delivery failure, or a number or email that does not match your employer's records. Please write to app@moveinsync.com with your employer's name and we will check which one it is."
-   },
-   {
-    "reviewId": "527ddedf-47fb-452b-95f9-c968896d1aaf",
-    "date": "2026-10-04",
-    "score": 1,
-    "version": "12.19.0",
-    "theme": "not_a_complaint",
-    "safety": false,
-    "text": "good",
-    "draft": "Thank you for the feedback. If something did go wrong, please tell us at app@moveinsync.com and we will look into it."
    }
   ]
  },
@@ -2314,43 +2314,43 @@
  "stages": [
   {
    "id": "other",
-   "n": 202,
+   "n": 198,
    "share_pct": 30.3
   },
   {
    "id": "access",
-   "n": 147,
-   "share_pct": 22.1
+   "n": 146,
+   "share_pct": 22.3
   },
   {
    "id": "ride",
    "n": 70,
-   "share_pct": 10.5
+   "share_pct": 10.7
   },
   {
    "id": "app_general",
-   "n": 59,
+   "n": 58,
    "share_pct": 8.9
   },
   {
    "id": "booking",
-   "n": 57,
-   "share_pct": 8.6
+   "n": 55,
+   "share_pct": 8.4
   },
   {
    "id": "support",
    "n": 40,
-   "share_pct": 6.0
-  },
-  {
-   "id": "tracking",
-   "n": 37,
-   "share_pct": 5.6
+   "share_pct": 6.1
   },
   {
    "id": "trip_info",
-   "n": 37,
-   "share_pct": 5.6
+   "n": 36,
+   "share_pct": 5.5
+  },
+  {
+   "id": "tracking",
+   "n": 35,
+   "share_pct": 5.4
   },
   {
    "id": "no_show",
@@ -2359,47 +2359,47 @@
   },
   {
    "id": "boarding",
-   "n": 6,
-   "share_pct": 0.9
+   "n": 5,
+   "share_pct": 0.8
   }
  ],
  "owners": [
   {
    "id": "app",
-   "n": 356,
-   "share_pct": 53.5
+   "n": 349,
+   "share_pct": 53.4
   },
   {
    "id": "unclear",
-   "n": 177,
-   "share_pct": 26.6
+   "n": 173,
+   "share_pct": 26.5
   },
   {
    "id": "ops",
    "n": 115,
-   "share_pct": 17.3
+   "share_pct": 17.6
   },
   {
    "id": "policy",
-   "n": 18,
-   "share_pct": 2.7
+   "n": 17,
+   "share_pct": 2.6
   }
  ],
  "owners_of_specific": [
   {
    "id": "app",
-   "n": 356,
-   "share_pct": 74.3
+   "n": 349,
+   "share_pct": 74.1
   },
   {
    "id": "ops",
    "n": 105,
-   "share_pct": 21.9
+   "share_pct": 22.3
   },
   {
    "id": "policy",
-   "n": 18,
-   "share_pct": 3.8
+   "n": 17,
+   "share_pct": 3.6
   }
  ],
  "after_update": {
